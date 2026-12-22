@@ -5,7 +5,11 @@ status: preliminary
 ---
 # Uttar Pradesh Police Encounter Tracker
 
-Independent research on police encounters since March 2017.
+Independent research on reported police encounters since March 2017.
+
+**Data quality notice:** The incident collection is provisional. The previous working tally of 168 records and 225 injury events has not been independently recomputed or source-verified. It is not a count of unique people or verified leg injuries. See the [evidence audit](audit.md).
+
+## Reported historical statistics (pending source revalidation)
 
 | Measure | Reported count |
 |---|---:|
@@ -16,8 +20,11 @@ Independent research on police encounters since March 2017.
 | Identifiable suspects in cattle-related shooting research since 2020 | 627 |
 | Muslim share of that subset | Approximately 93% |
 
-Source: [Associated Press, October 2026](https://apnews.com/article/5535bd76395f0362be4366aee4ac76ac). Police deny religious targeting and maintain that officers fire defensively. The subset cannot establish statewide demographics or intent.
+Previously attributed to [Associated Press](https://apnews.com/article/5535bd76395f0362be4366aee4ac76ac); original source and underlying dataset require revalidation. Police deny religious targeting and maintain that officers fire defensively. The subset cannot establish statewide demographics or intent.
 
+## Collection
 - [Historical statistics](records/statistics.md)
 - [Methodology](methodology.md)
 - [Sources](sources.md)
+- [Evidence audit](audit.md)
+- [Incident collection directory](records/)
