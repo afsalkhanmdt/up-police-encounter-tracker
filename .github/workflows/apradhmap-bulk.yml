@@ -1,0 +1,35 @@
+name: ApradhMap bulk collection
+on:
+  workflow_dispatch:
+    inputs:
+      terms_reviewed:
+        description: 'Confirm site terms permit automated collection and reuse'
+        type: boolean
+        required: true
+        default: false
+permissions:
+  contents: read
+jobs:
+  collect:
+    if: inputs.terms_reviewed == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4
+      - name: Collect district leads
+        run: |
+          districts="agra aligarh ambedkar-nagar amethi amroha auraiya ayodhya azamgarh baghpat bahraich ballia balrampur banda barabanki bareilly basti bhadohi bijnor budaun bulandshahr chandauli chitrakoot deoria etah etawah farrukhabad fatehpur firozabad gautam-buddha-nagar ghaziabad ghazipur gonda gorakhpur hamirpur hapur hardoi hathras jalaun jaunpur jhansi kannauj kanpur-dehat kanpur-nagar kasganj kaushambi kushinagar lakhimpur-kheri lalitpur lucknow maharajganj mahoba mainpuri mathura mau meerut mirzapur moradabad muzaffarnagar pilibhit pratapgarh prayagraj raebareli rampur saharanpur sambhal sant-kabir-nagar shahjahanpur shamli shravasti siddharthnagar sitapur sonbhadra sultanpur unnao varanasi"
+          for district in $districts; do
+            python scripts/collect_apradhmap.py --terms-reviewed --district "$district" --pages 3 || echo "FAILED: $district" >> collection-errors.txt
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: apradhmap-candidates
+          path: |
+            records/apradhmap-import.md
+            collection-errors.txt
