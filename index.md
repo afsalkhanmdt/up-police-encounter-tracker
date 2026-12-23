@@ -28,3 +28,10 @@ Previously attributed to [Associated Press](https://apnews.com/article/5535bd763
 - [Sources](sources.md)
 - [Evidence audit](audit.md)
 - [Incident collection directory](records/)
+
+## Reconciliation and reproducibility
+
+- [Historical deduplication decisions](records/deduplication.md)
+- [Canonical register generator](scripts/build_register.py)
+
+Run `python3 scripts/build_register.py` from the repository checkout to generate `records/canonical.md`. Generated totals supersede manual running tallies only after review. The generated register is a candidate dataset, not a source-verified publication.
