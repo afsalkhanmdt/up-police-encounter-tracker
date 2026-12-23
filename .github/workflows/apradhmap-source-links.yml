@@ -1,0 +1,68 @@
+name: ApradhMap source links
+on:
+  workflow_dispatch:
+    inputs:
+      terms_reviewed:
+        description: Confirm collection and reuse permitted
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  actions: read
+jobs:
+  extract:
+    if: inputs.terms_reviewed == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: evidence-pilot
+          run-id: 51366946237
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - run: pip install beautifulsoup4
+      - name: Extract external evidence candidates
+        run: |
+          python - <<'PY'
+          import csv, time, urllib.request, urllib.robotparser
+          from urllib.parse import urlsplit,urljoin
+          from bs4 import BeautifulSoup
+          base='https://apradhmap.com'
+          ua='OpenLawIndiaResearch/1.0 (+https://openlawindia.org)'
+          def fetch(url):
+              with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':ua}),timeout=30) as r:
+                  return r.read().decode()
+          robots=urllib.robotparser.RobotFileParser()
+          robots.parse(fetch(base+'/robots.txt').splitlines())
+          cache={}
+          with open('evidence.csv',encoding='utf-8') as src, open('source-links.csv','w',newline='',encoding='utf-8') as dst:
+              w=csv.writer(dst)
+              w.writerow(['district','index_id','index_date','leg_mention','incident_url','external_candidate_url','status'])
+              for row in csv.DictReader(src):
+                  for url in row['candidate_links'].split():
+                      if urlsplit(url).hostname not in ('apradhmap.com','www.apradhmap.com') or url==row['listing']: continue
+                      if not robots.can_fetch(ua,url): continue
+                      if url not in cache:
+                          time.sleep(max(5,robots.crawl_delay(ua) or 0))
+                          try:
+                              soup=BeautifulSoup(fetch(url),'html.parser')
+                              links=set()
+                              for a in soup.select('main a[href], article a[href]'):
+                                  u=urljoin(url,a['href'])
+                                  h=urlsplit(u).hostname
+                                  if urlsplit(u).scheme in ('http','https') and h and h not in ('apradhmap.com','www.apradhmap.com'):
+                                      links.add(u)
+                              cache[url]=(sorted(links),'candidate' if links else 'no external links')
+                          except Exception as e:
+                              cache[url]=([],type(e).__name__)
+                      links,status=cache[url]
+                      for link in links or ['']:
+                          w.writerow([row['district'],row['index_id'],row['index_date'],row['leg_mention'],url,link,status])
+          print('Distinct pages attempted:',len(cache))
+          print('Pages with external candidates:',sum(bool(v[0]) for v in cache.values()))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: source-links
+          path: source-links.csv
