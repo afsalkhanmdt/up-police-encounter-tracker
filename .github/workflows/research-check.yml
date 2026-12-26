@@ -1,0 +1,22 @@
+name: Check encounter sources
+on:
+  push:
+    branches: [research/incident-verification-dec26]
+    paths: [scripts/scan_sources.py, .github/workflows/research-check.yml]
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 scripts/scan_sources.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research-screen
+          path: scan/*.csv
+          retention-days: 14
