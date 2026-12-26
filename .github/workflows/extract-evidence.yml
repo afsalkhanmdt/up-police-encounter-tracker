@@ -38,7 +38,14 @@ jobs:
           import csv
           from collections import Counter
           with open('verification/review/extracted.csv') as source:
-              counts = Counter(row['retrieval_status'] for row in csv.DictReader(source))
+              rows = list(csv.DictReader(source))
+          counts = Counter(row['retrieval_status'] for row in rows)
+          with open('verification/review/unresolved.csv', 'w', newline='') as out:
+              writer = csv.writer(out)
+              writer.writerow(['lead', 'source_url', 'retrieval_status'])
+              for row in rows:
+                  if row['retrieval_status'] != 'retrieved':
+                      writer.writerow([row['lead'], row['source_url'], row['retrieval_status']])
           total = sum(counts.values())
           print(f"### Retrieved {counts['retrieved']:,} of {total:,} articles ({counts['retrieved']/max(total, 1):.1%})")
           print()
@@ -50,7 +57,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add verification/review/extracted.csv verification/review/possible_overlaps.csv
+          git add verification/review/extracted.csv verification/review/possible_overlaps.csv verification/review/unresolved.csv
           if ! git diff --cached --quiet; then
             git commit -m 'Save extracted evidence hints, unverified'
             git push origin HEAD:research/extraction-dec26
