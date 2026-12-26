@@ -6,7 +6,7 @@ status: secondary-source records
 
 | ID | Date | District | Injured persons | Persons with leg injuries | Allegation |
 |---|---|---|---:|---:|---|
-| UP-2026-003 | 2026-06-12 | Shahjahanpur | 1 | 1 | Rape allegation |
+| UP-2026-003 | 2026-06-12 (family account, exact date unconfirmed) | Shahjahanpur | 1 | 1 | Rape allegation |
 
 [Times of India report](https://timesofindia.indiatimes.com/city/meerut/3-months-after-encounter-25yo-undertrial-with-broken-bone-awaits-implant-depts-cite-budgetary-constraints/articleshow/134178039.cms): an undertrial reportedly sustained injuries to both legs and required surgery for a fracture. Family disputed the accusation and alleged a custodial shooting. Primary records and judicial findings not obtained. Both legs injured counts as one injured person.
 

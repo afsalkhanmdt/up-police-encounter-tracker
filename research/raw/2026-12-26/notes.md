@@ -8,7 +8,7 @@ Dates are publication or update dates. Accounts attributed to police via Hindust
 
 - [Sep 18, 2019](https://www.hindustantimes.com/noida/two-arrested-following-police-encounter-in-noida/story-Nj4wwk89TXwf4q8hu8hv4H.html) Noida • Sector 24 and crime branch, two arrested, one left leg injury
 
-- [Oct 26, 2020](https://www.hindustantimes.com/noida/two-wanted-criminals-arrested-after-separate-encounters-in-greater-noida/story-0r7yfAYvTQb3ER65EvLNvL_amp.html) Greater Noida • two separate encounters reported, one left leg injury described here
+- [Oct 26, 2020](https://www.hindustantimes.com/noida/two-wanted-criminals-arrested-after-separate-encounters-in-greater-noida/story-0r7yfAYvTQb3ER65EvLNvL_amp.html) Greater Noida • two separate encounters reported, one right-leg and one left-leg injury in separate arrests (full report checked 26 December 2026)
 
 - [Nov 27, 2021](https://www.hindustantimes.com/cities/noida-news/murder-convict-evading-arrest-held-in-kidnapping-case-police-101638036255132.html) Ghaziabad Raj Nagar Extension • STF and crime branch, one leg injury
 

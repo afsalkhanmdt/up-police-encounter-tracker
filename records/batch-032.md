@@ -8,7 +8,7 @@ Sources: [Indian Express](https://indianexpress.com/article/cities/lucknow/uttar
 | B032-2 | 2026-05-05 | Muzaffarnagar / Kotwali | 1 | Dacoity |
 | B032-3 | 2026-05-05 | Muzaffarnagar / Budhana | 1 | Dacoity |
 | B032-4 | 2026-05-05 | Muzaffarnagar / Mansoorpur | 1 | Phone snatching |
-| B032-5 | 2026-05-05 | Muzaffarnagar / Nai Mandi | 1 | Theft (separate case) |
+| B032-5 | 2026-05-05 | Muzaffarnagar / jurisdiction unconfirmed | 1 | Theft (possible overlap, see batch 033) |
 | B032-6 | 2026-05-06 | Muzaffarnagar / Nai Mandi | 2 | Phone snatching |
 | B032-7 | 2026-05-06 | Muzaffarnagar / Nai Mandi | 2 | Phone snatching (separate encounter) |
 
