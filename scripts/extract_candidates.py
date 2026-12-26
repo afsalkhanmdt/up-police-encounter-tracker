@@ -11,6 +11,23 @@ from evidence import extract
 folder = base/'verification/review'
 fields = ['lead','source_url','retrieval_status','signal','publication_hint_not_incident_date','place_mentions','passage_lines','side_hint','passage_key','body_sha256','incident_date','district_confirmed','police_station','people_injured','verification_status']
 
+
+from threading import Lock
+_progress_lock = Lock()
+_progress_total = 0
+_progress_done = 0
+_progress_counts = defaultdict(int)
+_progress_start = time.monotonic()
+def progress(status):
+    global _progress_done
+    with _progress_lock:
+        _progress_done += 1
+        _progress_counts[status] += 1
+        if _progress_done % 25 == 0 or _progress_done == _progress_total:
+            elapsed = max(time.monotonic()-_progress_start, 0.001)
+            pct = 100*_progress_done/max(_progress_total,1)
+            print(f'PROGRESS {_progress_done}/{_progress_total} ({pct:.1f}%) | elapsed {elapsed:.0f}s | outcomes {dict(_progress_counts)}', flush=True)
+
 def process(pair):
     host, rows = pair
     robots = {}
@@ -19,6 +36,7 @@ def process(pair):
     stopped = False
     results = []
     for row in rows:
+        if results: progress(results[-1]['retrieval_status'])
         ref,url = row['lead'],row['source_url']
         result = dict.fromkeys(fields,'')
         result.update(lead=ref,source_url=url,verification_status='unverified')
@@ -60,9 +78,11 @@ def process(pair):
             stopped=e.code in (403,429,503)
         except Exception:
             result['retrieval_status']='fetch_or_extract_error'
+    if results: progress(results[-1]['retrieval_status'])
     return results
 
 def main():
+    global _progress_total
     groups=defaultdict(list)
     target=folder/'extracted.csv'
     previous={}
@@ -74,6 +94,7 @@ def main():
             if row['lead'] not in previous:
                 host=(urlsplit(row['source_url']).hostname or '').removeprefix('www.')
                 groups[host].append(row)
+    _progress_total = sum(map(len,groups.values()))
     with target.open('w') as f:
         w=csv.DictWriter(f,fieldnames=fields)
         w.writeheader()
