@@ -4,7 +4,10 @@ on:
     branches: [research/incident-verification-dec26]
     paths: [scripts/scan_sources.py, .github/workflows/research-check.yml]
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: encounter-research-checkpoint
+  cancel-in-progress: false
 jobs:
   scan:
     runs-on: ubuntu-latest
@@ -12,8 +15,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: false
+          persist-credentials: true
       - run: python3 scripts/scan_sources.py
+      - name: Persist screening checkpoint
+        if: always()
+        run: |
+          if [ -d scan ]; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            mkdir -p verification/checkpoints
+            cp scan/*.csv verification/checkpoints/ || true
+            git add verification/checkpoints
+            if ! git diff --cached --quiet; then
+              git commit -m 'Persist source screening checkpoint (not verified incidents)'
+              git push origin HEAD:research/incident-verification-dec26
+            fi
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
