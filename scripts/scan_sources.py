@@ -21,6 +21,23 @@ navbharatlive.com yugjagran.com khaskhabar.com hindustantimes.com bharatdeep.com
 indianexpress.com thehindu.com newindianexpress.com news18.com ndtv.com""".split())
 
 
+
+from threading import Lock
+_progress_lock = Lock()
+_progress_total = 0
+_progress_done = 0
+_progress_counts = defaultdict(int)
+_progress_start = time.monotonic()
+def progress(status):
+    global _progress_done
+    with _progress_lock:
+        _progress_done += 1
+        _progress_counts[status] += 1
+        if _progress_done % 25 == 0 or _progress_done == _progress_total:
+            elapsed = max(time.monotonic()-_progress_start, 0.001)
+            pct = 100*_progress_done/max(_progress_total,1)
+            print(f'PROGRESS {_progress_done}/{_progress_total} ({pct:.1f}%) | elapsed {elapsed:.0f}s | outcomes {dict(_progress_counts)}', flush=True)
+
 def inventory():
     items = defaultdict(list)
     for f in sorted(raw.glob('20*-*.md')) + sorted(raw.glob('backfill/sources-*.md')):
@@ -101,6 +118,12 @@ def scan(pair):
     print(f'{host}: {len(urls)} sources, {len(previous)} saved results', flush=True)
     with target.open('w', newline='') as f:
         w = csv.writer(f)
+        original = w
+        class Tracked:
+            def writerow(self, row):
+                original.writerow(row)
+                if row[0] != 'lead': progress(row[1])
+        w = Tracked()
         w.writerow(['lead','status','publication_hint','body_sha256'])
         robots = {}
         delay = 1.5
@@ -172,6 +195,7 @@ if __name__ == '__main__':
                 groups[h].append((flag,ref,url))
             w.writerow([ref,' '.join(x for x,_ in refs if x!=ref),h,flag,'screen' if eligible else 'manual'])
     print('Inventory',len(items),'eligible',sum(map(len,groups.values())),flush=True)
+    _progress_total = sum(map(len,groups.values()))
     if '--inventory' not in sys.argv:
         with ThreadPoolExecutor(8) as pool:
             list(pool.map(scan,sorted(groups.items(),key=lambda p:-len(p[1]))))
