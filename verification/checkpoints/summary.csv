@@ -1,0 +1,13 @@
+status,count
+deferred,8827
+fire_only,1163
+http_301,15
+http_308,199
+http_403,1
+http_404,3
+http_410,28
+leg_and_fire,3315
+no_police_hit,590
+other,94
+robots_unknown,47
+short,511
