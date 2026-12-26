@@ -92,14 +92,29 @@ def get(url):
 
 def scan(pair):
     host, urls = pair
-    with (out/(host+'.csv')).open('w', newline='') as f:
+    target = out/(host+'.csv')
+    checkpoint = base/'verification/checkpoints'/(host+'.csv')
+    previous = {}
+    if checkpoint.exists():
+        with checkpoint.open(newline='') as old:
+            previous = {row['lead']: row for row in csv.DictReader(old) if row['status'] in ('short','no_police_hit','leg_and_fire','fire_only','other','robots_disallow')}
+    print(f'{host}: {len(urls)} sources, {len(previous)} saved results', flush=True)
+    with target.open('w', newline='') as f:
         w = csv.writer(f)
         w.writerow(['lead','status','publication_hint','body_sha256'])
         robots = {}
         delay = 1.5
         stopped = False
-        for flag, ref, url in sorted(urls, key=lambda x:('LIUE'.index(x[0]),x[1])):
-            if stopped:
+        deadline = time.monotonic() + 1200
+        for n, (flag, ref, url) in enumerate(sorted(urls, key=lambda x:('LIUE'.index(x[0]),x[1])), 1):
+            if n % 25 == 0:
+                print(f'{host}: {n}/{len(urls)}', flush=True)
+            if ref in previous:
+                row = previous[ref]
+                w.writerow([row[k] for k in ('lead','status','publication_hint','body_sha256')])
+                f.flush()
+                continue
+            if stopped or time.monotonic() > deadline:
                 w.writerow([ref,'deferred','',''])
                 continue
             origin = 'https://' + urlsplit(url).netloc
