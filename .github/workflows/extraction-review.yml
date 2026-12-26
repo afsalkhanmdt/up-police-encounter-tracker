@@ -1,0 +1,21 @@
+name: Build incident review queues
+on:
+  push:
+    branches: [research/extraction-dec26]
+    paths: [scripts/build_review_queue.py, .github/workflows/extraction-review.yml]
+permissions:
+  contents: write
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build_review_queue.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add verification/review
+          if ! git diff --cached --quiet; then
+            git commit -m 'Save unverified incident review queues'
+            git push origin HEAD:research/extraction-dec26
+          fi
