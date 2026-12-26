@@ -6,7 +6,7 @@ Sources retrieved 2026-12-22. Eight individual incident leads and one unresolved
 |---|---|---|---:|---|---|
 | B012-1 | 2024-06-25 (report) | Jalaun | 2 | Robbery allegation | [Report](https://www.khaskhabar.com/local/uttar-pradesh/jalaun-news/news-police-encounter-with-criminals-2-criminals-shot-in-the-leg-news-hindi-1-648476-KKN.html) |
 | B012-2 | 2025-01-11 | Kanpur | 2 | Disputed police account; investigative report cites CCTV | [Report](https://www.youtube.com/watch?v=lBeUPOga88c) |
-| B012-3 | 2025-01-25 (arrest date; shooting date unknown) | Aligarh | 1 | Disputed police account | [Report](https://www.youtube.com/watch?v=lBeUPOga88c) |
+| B012-3 | 2025-01-25 (arrest date; shooting date unknown) | Unconfirmed (Aligarh police) | 1 | Disputed police account | [Report](https://www.youtube.com/watch?v=lBeUPOga88c) |
 | B012-4 | 2025-02-05/06 | Barabanki | 3 | Multiple encounters; cluster pending separation | [Report](https://www.aajtak.in/uttar-pradesh/story/police-encounter-in-barabanki-three-criminals-shot-in-the-leg-total-five-arrested-lclam-strc-2160085-2025-02-06) |
 | B012-5 | 2025-02-15 | Mainpuri | 1 | Attempted murder allegation | [Report](https://www.amarujala.com/uttar-pradesh/agra/aunchha-police-caught-a-rewarded-criminal-in-an-encounter-shot-in-the-leg-mainpuri-news-c-174-1-sagr1036-132107-2025-02-15) |
 | B012-6 | 2025-02-28 (report) | Lucknow | 1 | Transformer theft allegation | [Report](https://www.dailypioneer.com/uploads/2025/epaper/february/lucknow-english-edition-2025-02-28.pdf#page=2) |

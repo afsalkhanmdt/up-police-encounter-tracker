@@ -14,7 +14,7 @@ Of the 174 date fields, 97 first mention 2026. Dates include publication, arrest
 |---|---|
 | B032-1 and B032-5, B032-6 and B032-7 | Four possible overlaps involving six reported injuries. The fifth jurisdiction remains unknown. No case-level merger justified. |
 | B040-5 | Jaunpur supported by second paper. Conflicting summary retained in decisions. |
-| UP-2023-002 | Mixed hand and leg wounds. Exact leg count unresolved. |
+| UP-2023-002 | Local report specifies four people with leg wounds, one also wounded in the hand. |
 | UP-2026-001 and UP-2026-002 | One interviewee describes two shootings. No unique-person inference. |
 | UP-2026-003 | June 12 comes from the family account. R12 uses the September 13 article date. |
 | R05 | Full article describes two separate arrests and two wounded people. The first search extract captured only one wound. |
