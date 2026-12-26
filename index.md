@@ -1,3 +1,5 @@
+> **Withdrawn draft. Publication on hold. See [current decisions](verification/decisions.md).**
+
 # What the numbers tell us about police shootings in Uttar Pradesh
 
 **Open Law India · Research brief · 26 December 2026**

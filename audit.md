@@ -2,7 +2,7 @@
 
 [Research brief](index.md) · [Methods](methodology.md)
 
-**Release decision** — The 12-article table supports a descriptive brief. The working collection cannot establish a statewide tally of unique events or people.
+**Publication on hold.** See [current decisions](verification/decisions.md).
 
 ## How the register changed
 
@@ -14,7 +14,7 @@ Of the 174 date fields, 97 first mention 2026. Dates include publication, arrest
 |---|---|
 | B032-1 and B032-5, B032-6 and B032-7 | Four possible overlaps involving six reported injuries. The fifth jurisdiction remains unknown. No case-level merger justified. |
 | B040-5 | District conflict between summary and article body. Hold for confirmation. |
-| B011-1 and UP-2023-002 | Four injuries in each account. Leg-only count unresolved. |
+| UP-2023-002 | Mixed hand and leg wounds. Exact leg count unresolved. |
 | UP-2026-001 and UP-2026-002 | One interviewee describes two shootings. No unique-person inference. |
 | UP-2026-003 | June 12 comes from the family account. R12 uses the September 13 article date. |
 | R05 | Full article describes two separate arrests and two wounded people. The first search extract captured only one wound. |

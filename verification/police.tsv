@@ -1,0 +1,32 @@
+lead	page	event_start	event_end	district	station_or_unit	reported_leg_wounded	review_note
+001-018	1	2024-06-18		Ghaziabad	Kaushambi	1	Release dated June 19 describes left leg wound on previous day
+001-031	8	2024-09-21	2024-09-22	Saharanpur	Gagalheri	1	Arrest followed by weapon recovery in orchard. Shooting date bounded by narrative and release
+001-044	1	2024-08-04		Azamgarh	Devgaon	1	Right leg. Earlier July date relates to underlying case
+001-047	1	2024-02-26		Azamgarh	Kotwali	1	Right leg. Release next day
+001-050	1	2024-03-30		Azamgarh	Raunapar	2	Separate left and right leg wounds to two people
+001-078	1	2025-02-07		Barabanki	Fatehpur	1	Canal pursuit. Check against B012-4 before merging
+001-082	1			Bareilly	Shergarh	2	Release dated 25 December 2024. Six arrests and two leg wounds. Officer wrist injury excluded
+001-100	13	2024-10-23	2024-10-24	Bijnor	Noorpur	1	Overnight. Repeated passage on page 15 counted once
+001-104	4	2024-12-22		Bijnor	Nagina	2	Two described as wounded. Third arrest excluded
+001-107	1	2025-03-05		Ghaziabad	Ankur Vihar	1	Rural SWAT and local police. Wedding theft investigation
+001-108	13	2024-08-14		Bijnor	Nehtaur	1	Right leg
+001-112	5	2025-01-16		Bijnor	Noorpur	1	Night patrol. Release dated January 17
+001-126	1	2024-07-08		Budaun	Kunwargaon	1	Left leg. Release dated July 9
+001-127	1	2024-12-24	2024-12-25	Etawah	Vaidpura	1	Officer hand injury excluded
+001-189	1	2025-02-27		Ghaziabad	Indirapuram	1	Two detained. Body identifies one shot in leg
+001-195	2	2024-08-28		Ghaziabad	Sahibabad	1	Left leg
+001-196	1	2024-04-17		Ghaziabad	Indirapuram	1	Recovery after detention. Possible retelling on page 5 held
+001-200	2	2024-10-09		Ghaziabad	Loni	1	Nithora underpass. Release next day
+001-218	6	2024-09-25		Ghaziabad	Muradnagar	1	Weapon recovery. Release next day
+001-227	5	2025-03-01		Pratapgarh	Patti	1	March summary item 1. Case 53/2025
+001-227	5	2025-03-05		Pratapgarh	Fatanpur	2	March summary item 2. Case 45/2025
+001-227	5	2025-03-07		Pratapgarh	Kotwali Dehat	1	March summary item 3. Case 52/25
+001-227	6	2025-03-12		Pratapgarh	Aspur Devsara	1	March summary item 4. Case 65/25
+001-227	6	2025-03-22		Pratapgarh	Baghrai	1	March summary item 5. Case 65/25 at a different station
+001-227	6	2025-03-26		Pratapgarh	Patti	1	March summary item 6. Case 81/2025
+001-245	3	2024-12-27		Ghaziabad	Tronica City	1	Gate 2. Below left knee
+001-245	4	2024-12-27	2024-12-28	Ghaziabad	Teela Mode	1	Koyal Enclave. Separate patrol
+001-287	1	2024-12-23	2024-12-24	Saharanpur	Gangoh	1	Overnight vehicle check
+001-290	1	2024-09-05		Saharanpur	Nagal	2	Two people described as shot. Unrelated limb reference later excluded
+001-297	1	2025-01-04		Saharanpur	Chilkana	1	Left leg. Two other arrests excluded
+001-300	1	2024-02-26	2024-02-27	Saharanpur	Deoband	1	Overnight. Right leg
