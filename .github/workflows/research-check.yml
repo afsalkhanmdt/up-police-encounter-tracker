@@ -17,6 +17,23 @@ jobs:
         with:
           persist-credentials: true
       - run: python3 scripts/scan_sources.py
+      - name: Summarize screening outcomes
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import csv, collections, pathlib
+          p = pathlib.Path('scan')
+          counts = collections.Counter()
+          for f in p.glob('*.csv'):
+              if f.name != 'inventory.csv':
+                  with f.open() as stream:
+                      counts.update(row['status'] for row in csv.DictReader(stream))
+          print(dict(counts))
+          with (p/'summary.csv').open('w') as stream:
+              w=csv.writer(stream)
+              w.writerow(['status','count'])
+              w.writerows(sorted(counts.items()))
+          PY
       - name: Persist screening checkpoint
         if: always()
         run: |
