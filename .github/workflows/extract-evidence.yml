@@ -31,7 +31,21 @@ jobs:
           fi
       - name: Extract uncached articles with live progress
         run: python3 -u scripts/extract_candidates.py
-      - run: python3 scripts/review_overlaps.py
+      - name: Compare reports and summarize saved retrieval outcomes
+        run: |
+          python3 scripts/review_overlaps.py
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import csv
+          from collections import Counter
+          with open('verification/review/extracted.csv') as source:
+              counts = Counter(row['retrieval_status'] for row in csv.DictReader(source))
+          total = sum(counts.values())
+          print(f"### Retrieved {counts['retrieved']:,} of {total:,} articles ({counts['retrieved']/max(total, 1):.1%})")
+          print()
+          for status, count in sorted(counts.items()):
+              print(f"- {status} — {count:,}")
+          print("\nIncident verification remains separate.")
+          PY
       - name: Persist extraction results
         run: |
           git config user.name 'github-actions[bot]'
