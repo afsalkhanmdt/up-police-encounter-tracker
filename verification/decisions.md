@@ -8,7 +8,7 @@
 - [B032](../records/batch-032.md) cites the Indian Express breakdown for 5 and 6 May. The two theft accounts identify different suspects. The fifth station remains unresolved. On May 6 the article expressly separates two successive arrests of different pairs. Retain the four rows as distinct reported events. Do not add the wider 40-hour total.
 - [B034](../records/batch-034.md) rows 2 and 3 refer to the May 7 report in row 1. Row 5 refers to the April operation in row 4. The latter describes a second interception near Kalinjara after a wireless alert. Only one of the two people arrested in that interception is reported shot.
 - [B011-1](../records/batch-011.md) specifies all four people injured in the legs at Gahmar. The earlier audit flag is withdrawn. [Unnao and Ballia](../records/2025.md) rows 001 and 009 explicitly describe two and four people with leg injuries respectively. The November Ghaziabad account in [2021](../records/2021.md) quotes a police note dating the operation to 11 November.
-- Hold UP-2019-003 through 005 and 007 for injury location. UP-2023-002 mixes hand and leg wounds. B040-5 has conflicting districts. No inferred leg count or silent correction.
+- Hold UP-2019-005 and 007 for injury location. UP-2023-002 mixes hand and leg wounds. B040-5 has a conflicting summary, resolved below for district only. No inferred leg count or silent correction.
 
 ## Police records and matching press reports
 
@@ -24,3 +24,9 @@
 | 001-196 | 015-258 | Different stations and circumstances. No match |
 
 No public count is derived by adding these rows to the old register or to the news samples.
+
+## Historical follow-up
+
+- [2019](../records/2019.md) rows 001 and 003 describe separate arrests on Monday 24 June. The local account separates the morning Kakrauli operation from the afternoon Nai Mandi arrest near Silajuddi. It explicitly reports a leg injury in each. Row 004 matches the Chiluatal arrest near Sports College on Monday night by alias, reward and underlying case. Its local report specifies a leg injury. Both local articles were updated shortly after midnight on Tuesday 25 June. Two unknown injury locations resolved, no new events added to that table.
+- For B040-5, retain Jaunpur. [Desh Ki Upasana, 4 September 2024, printed p. 3, left column](https://deshkiupasana.com/wp-content/uploads/2024/09/04-09-2024-DKU.pdf#page=3) locates the operation at Mokalpur in Mariyahu, Jaunpur. The joint team, extortion case, motorcycle, single leg injury and escaped companion match the [article body](https://www.amarujala.com/uttar-pradesh/jaunpur/police-encounter-in-jaunpur-criminal-arrested-after-shot-in-leg-and-injured-2024-09-04). Its summary says Ghazipur. Preserve the discrepancy. Tuesday night comes from the article body. Both accounts rely on police.
+- [Gorakhpur extraction](gorakhpur.md) keeps historical mentions separate until comparison with the full register. No publication clearance.
