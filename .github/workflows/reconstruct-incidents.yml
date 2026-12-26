@@ -1,0 +1,39 @@
+name: Incident reconstruction review
+on:
+  push:
+    branches: [research/extraction-dec26]
+    paths: [.github/workflows/reconstruct-incidents.yml]
+permissions:
+  contents: read
+concurrency:
+  group: encounter-reconstruction
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build source-linked provisional review records
+        run: |
+          python3 -u - <<'PY'
+          import csv, collections, pathlib
+          p=pathlib.Path('verification/review')
+          rows=list(csv.DictReader((p/'extracted.csv').open()))
+          rows=[r for r in rows if r['retrieval_status']=='retrieved']
+          groups=collections.defaultdict(list)
+          for i,r in enumerate(rows,1):
+              groups[r['body_sha256'] or r['lead']].append(r)
+              if i%100==0 or i==len(rows):
+                  print(f'Inventory {i}/{len(rows)} ({100*i/len(rows):.1f}%)',flush=True)
+          with (p/'reconstruction_queue.csv').open('w',newline='') as f:
+              w=csv.writer(f)
+              w.writerow(['source_group','lead','source_url','publication_hint_not_incident_date','place_mentions','signal','incident_date','district','review_status'])
+              for key,rs in groups.items():
+                  for r in rs:
+                      w.writerow([key,r['lead'],r['source_url'],r['publication_hint_not_incident_date'],r['place_mentions'],r['signal'],'','','requires_incident_evidence'])
+          print(f'{len(rows)} sources in {len(groups)} exact-content review groups; not incident counts')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reconstruction-review
+          path: verification/review/reconstruction_queue.csv
