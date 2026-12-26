@@ -131,7 +131,7 @@ def scan(pair):
         robots = {}
         delay = 1.5
         stopped = False
-        deadline = time.monotonic() + 1800
+        deadline = time.monotonic() + 2400
         for n, (flag, ref, url) in enumerate(sorted(urls, key=lambda x:('LIUE'.index(x[0]),x[1])), 1):
             if n % 25 == 0:
                 print(f'{host}: {n}/{len(urls)}', flush=True)
