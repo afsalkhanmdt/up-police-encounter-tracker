@@ -29,7 +29,7 @@ jobs:
             git commit -m 'Checkpoint refreshed queues and possible article overlaps'
             git push origin HEAD:research/extraction-dec26
           fi
-      - name: Extract uncached articles with live progress
+      - name: Extract newly screened and uncached articles with live progress
         run: python3 -u scripts/extract_candidates.py
       - name: Compare reports and summarize saved retrieval outcomes
         run: |
