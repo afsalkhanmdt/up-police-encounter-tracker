@@ -3,17 +3,25 @@ body_sha256,011fa4653f234c6ccb274f11982a42a55a11aae1959a58261261a9dcc4c298f0,2,0
 body_sha256,014d7e5e28a97e893e183528d5b314b2934c5fa07a131241ac7fb1391777197c,2,2017-6:177 2024-6:213
 body_sha256,0941175b8fa3cf27699aa6905542f0f23e57b7a80e3fd66c4b071cb91f6da54d,2,021-382 022-095
 body_sha256,0a3c11e20a96fcabc0cf70b6b95607964dcf6ec4d999f145b5a94f6d7b57007d,2,007-418 008-420
+body_sha256,0f82afe979b7896336c38ef234715269f32314d60ec323a717ebcb3e82ac10ba,2,022-060 022-223
+body_sha256,11383c65f5b9c72d26235608d138dd2ac4c9d12d012b51c5139fdf036aee7502,2,009-259 2023-0:71
 body_sha256,11a1587291ab6047bd1d5b5c80c5830f3a271f47d694257c1b1783925b48a81c,2,006-110 2024-6:203
 body_sha256,11e22ef85c5dfde53c3be09101a5ff540713ccfd14744af7ff93fc60cd71eb8e,2,010-168 017-175
+body_sha256,1d1799c43bc6e39725a65cc62e69ddaa64144963a9c64ab1a3ec1563f0cbf539,2,022-387 022-418
 body_sha256,1e0f20a0e50cebe1495e449df38ec29543e2ccd549a7d2276a08aac059120478,2,011-233 017-277
 body_sha256,22701ae9e59fbc6a0e77d29a2c8a3553d88eb982bf846f1a69dac9032d1143ea,2,009-304 2023-6:283
+body_sha256,2535c65e78d71864b560c5dfd539906128e2666913cea0f8d510ae4a95aaeb3a,2,011-075 011-082
 body_sha256,28fa61c1fa410bdacfa4c063be33281a7d2ec6d0ff5a61445841c5b03d95a09e,2,009-013 010-090
 body_sha256,2c358a441fa12e5540d6394e7ec4a18067a43a6e7ccd1785d1e21d2cfd933283,2,010-344 010-349
+body_sha256,2d4f1f3b9b6cd49e48905517dce18f031acd9275dadc3b6011cd0011a483edf7,2,009-105 009-396
+body_sha256,30780731d71234f50202de879c8f32ddff0ffc6934064d7fd7cb822ce24e2a7d,2,006-095 011-112
+body_sha256,32c3ba09a1c1d0c3685f4539e6c7b07038959eabdc41237d7476249bb9c4baf1,2,007-310 022-108
 body_sha256,3559dba9370a90c0e8a6a4a4b424d7671e86c01c73af106283439f61e873658c,2,009-399 010-286
 body_sha256,3a3afa1d7fdc596688642026354fe06250fe6612e6f6ae0fc33130237b5343ca,2,006-122 2025-6:154
 body_sha256,43262f76c791da871025578e2018dfcf4f616a85b581ad9f10a634f2f5f78829,2,008-106 017-068
 body_sha256,43bd3ac8172efe0a5c5c9dbc2ff850dce36519c3c1d8a01e660e659fbee660b7,2,2017-6:197 2023-6:233
 body_sha256,4756a1001f895ce1d2c7c3789c89d1e534cc6e835220d163382b0d57879dd244,2,011-228 2020-6:229
+body_sha256,4772a2b25cba3cdfad8bee39e7d34e6d631b30411679c668f1ce4eeb9075705b,2,022-068 022-400
 body_sha256,484d82f99b31b07036c87f5c5bf8d5e1ad3397f210ce3e5a18ae5c7e5962dfac,2,006-061 007-221
 body_sha256,4be7d6456be002b4422d2b0ecfe3f11176004930c24a35c9e502b49f2eebe028,2,009-116 017-106
 body_sha256,4f762f455b049f794ac7e37e9b435757e22527666491938043aab143bfd6783c,2,033-007 2017-6:228
@@ -29,39 +37,59 @@ body_sha256,67a2f13bcd1153de2283de03e60cd47779ec5e3e647b69ef23f1443beb6e86df,2,0
 body_sha256,6bf3d1291619aebf51b8912f0bc3a3f9a7bff7aefac7be58b3aa50b403745473,2,022-216 029-425
 body_sha256,71f33729b5d94e19e1ee67705a129965ccc29e818ae68105a15a39ad13a75ee3,2,007-151 017-002
 body_sha256,74530239d95b2c556a181d92380ddf49992efb7e83dde495806fa445cb9e2774,2,016-363 2019-6:118
+body_sha256,76fa4378c7784a464d785566622dc834f3152b269c87eb95b8d4803f285e4a23,2,010-070 017-163
+body_sha256,86143478a5823f608a1ab7ac57f2741e8106f84c623c55f979fa44364fdfeefb,2,008-373 008-376
 body_sha256,8c3fc45309aa58833018ba3c2e33f2867e129c80bfea350c8dd88b3755122aa8,2,017-038 017-185
 body_sha256,8c930b8898d8095a09c4a69a1c3bb34968598e739a80d67ba48d9ef17835f385,2,006-287 016-402
+body_sha256,8d8deba764456fe07ee42f777bbd72d917d61aaef06cde9b7e7ca47d24c3879b,2,021-450 022-168
 body_sha256,92736a3cb92dd7c28da4426fd2fc1f9a5b055b54c13ce3775648da215fb07df8,2,009-276 2024-6:65
 body_sha256,94ac826db79721a346b174be720bb29c13ccba5bf3fefe3178492ee67fb4db1f,2,006-263 006-271
 body_sha256,9635e0b14176c3baf172efbe50756988c54cf07c94544f204a9482e3b2ea1dac,2,007-125 016-449
+body_sha256,98c56a528c0627f375f8120dad5de68360c94881d8a73345b314535ac6f19132,2,022-244 022-291
+body_sha256,9a45847aaf51f1560bb920623572f0391919b4660770b47aa319115bbc2aed42,2,009-177 011-159
+body_sha256,9d0c78c18c0505cff6d46aec83c5fbf5a69272d72e37bfa5332c6d4d189bb8b3,2,021-418 022-389
 body_sha256,a1ac7e39ed7c2482710141ed6ab9a1b55a52e424a93abce2df8d55b1e2c6553c,2,007-407 2025-6:138
+body_sha256,a3b282f773756d0bf9f9329587423d348a00f4d1fb96801769ab268cc2791b8c,2,007-397 025-290
 body_sha256,a45424720e6eeb3eb2a7cd4e063c75493081d45b394d732b8cf4eb54c8bd47a4,2,010-149 010-421
 body_sha256,a615e5e9c4e5d941d16e24d2058550dc322cef58758655b64f65223437e3f3af,2,007-430 2026-6:287
 body_sha256,a7724c83b193f7aa1aebb4a7a3991b98c21c12418f8d2fc480dd62fcca87554d,2,009-334 017-129
 body_sha256,a7e9900525e907d5d800ad200466a5a5476859c35575aebecff69aa9c4fab0ee,2,025-174 025-338
 body_sha256,a8c0bf6c53f7e89bfa194b0035aed032c256e1521bbe7fd5d5725393532f85f4,2,009-240 017-117
 body_sha256,ab9337f105587a054f55f0998832ac28788890a95ead319dfafde4f2eb604394,2,007-121 016-367
+body_sha256,abc8c94e2fcd2438a416a2b67750c86435b430934a5f6973eb7395c961e57c56,2,007-064 011-149
 body_sha256,b0a0f4fc4053ba877a670e6ba3d916f13f1c1187e3a97992205688b969b58363,2,2022-6:252 2022-6:259
+body_sha256,b2479f29d21781842b0e0dd6457cd2991bfb1c4382dbe0822109c4d847c4ee65,2,021-408 022-198
 body_sha256,b34d673cda356a1687e8f53fa3b5946377caa8f23daa0c14251936e57b9e8a06,2,006-266 2020-6:280
 body_sha256,b4b4ae523e67adb2e061a21d356737dfe4d213f6fd2c68d2e727fe5a20796dd2,2,2019-0:60 2019-0:64
+body_sha256,b5465e1cd738c0d20f550feb3afc765ede586ed80f9afa3ee467e5724004aecb,2,022-037 022-353
 body_sha256,b58663bcc319c28a611932adb831e875c476a6b5f29a20ef1d2e75000c3410ea,2,009-299 009-313
 body_sha256,b84000534a1608212b68f48fa42a6a78e279bb6cc8e46984f600533ea242afd3,2,006-448 016-422
 body_sha256,b88315f861889c951e72fe347fe5a951194ce0eb601edfbfb0e8095213e83bcf,2,027-266 027-422
 body_sha256,b8a7a9fc884e4512886998eeae4bb232a2961b47e54c4e53b2037fa4a6c9fbd4,2,007-062 008-220
 body_sha256,ba91399f72f80f530d634414e3525ef3aa4b5df48c8489e2594853ebe6c2bd91,2,007-041 007-042
+body_sha256,bd7d7981a639576e6709a4dff7387e65641b796577db8b7a92f3cf0937e0d034,2,009-394 017-143
 body_sha256,bd7ebc5d2640059040a34434aa9c208208b8c88a599ca221f2651debe840c50d,2,007-012 007-013
 body_sha256,bf4bc5371c55835e183211adc70e6451ef9163db09fe7a9a1ac78079301598b1,2,009-228 009-229
 body_sha256,bf4c98fbca45ebe49e7253b95af1e3983e39550753ad05ccb39075d7cc6c2d13,2,016-420 016-424
 body_sha256,c1148afd810191c201878d5c405da3702f3010fbe1742a043eb24823dd351ffb,2,006-081 006-317
 body_sha256,c175f8a404b4298689743b6d133f6215c5db272a1be99963f985e75c739d5254,2,011-128 017-263
 body_sha256,c1f4800d230515ed7590bf01d4f6eca3672953a05df6801cf905ff6077620e14,2,011-123 017-265
+body_sha256,c2108e5fbf45fd6cdef2152f10148d5f6df3ca033a5234055ef134fda81e08fe,2,006-141 017-144
+body_sha256,c484c6f89513bdf81bc236720b22c22163c251764f0af5a480f3c62b3275f384,2,022-070 022-222
+body_sha256,c491db8f8d47432c18505b0ec62381988ffa7ebe9ffea5257f8c06a7d8f487b9,2,022-271 030-154
+body_sha256,c4a765793913587d26e6ba2244c05184a9ea141cee358c027745159611fffb78,2,022-058 022-129
 body_sha256,caa175648981aa5472ab6511768d1f7f40162d83f153aabf6570935371cd09c7,2,006-446 016-421
+body_sha256,cb5ff4a97db3d39d733833277c4c05b54c324771eea9f8ba28034a2305e057b9,2,010-275 010-276
+body_sha256,ce2aa5e25371e5212d93e0608da2cc507ee9e689dbacb26a21e9a056776e4a52,2,008-049 017-063
 body_sha256,ce9b5419b756a7c3ebe1d8623aa0a008fbfdb6bdc76ce5e991c776e3995f0174,2,006-049 016-355
 body_sha256,d2025455ed9f83e7991b2ef7291443dbb50310ec6e9d025748397fdf76bb424c,2,008-355 008-356
+body_sha256,d43bcf14a62d2fedde632b4c5ff2d35772916a7da79b35edf282e9675ba4b21b,2,022-247 022-249
 body_sha256,d8a0677c53cc11e680e91c1ef9da2bdf1c9ba24eececdf0c01d54072e84f793d,2,006-258 2023-6:219
 body_sha256,d9ae61c64976ef8a48d3f0ee59c0b8408982d890713cee55ca5853046b465534,2,006-239 009-189
+body_sha256,d9cf5d6fff7e3804a76ab2a9bafccf806a3450f0dd1767a9462a24fd4a73f0e1,2,022-185 022-309
 body_sha256,db3c098fbadf7f0817a25a39f30590ba7488eba950c8f98eb9b296d3b7c2c0e6,2,005-414 030-405
 body_sha256,db94e3008c5e77ab6081ad8f8c1c03592ede28e214407364c03f59526185db4a,2,006-432 006-433
+body_sha256,e12a0b68817b4c2374349292097c53fe173234a58cf597a017a32245d72f7b78,2,022-009 025-420
 body_sha256,e45fa67a9bde2a894e1a6c584afa46404d380ca05324a6afcecaf0aa1a579030,2,011-035 011-036
 body_sha256,e4d7f2c04c0fe3cb8f07dc404f00154f172dc46088c608ea3b90d352d7d56348,2,007-450 017-057
 body_sha256,e57840d1b29a45c58c863b62bfafa57cf11e4ce1d74ed41cd7220ab0e3abb218,2,008-383 008-385
@@ -72,6 +100,7 @@ body_sha256,e8ecacc69e6304e130585e0048d5eb136b688ec54fa3fbb21f09b797442fb204,2,0
 body_sha256,e97d2535e9d481527bf9c991230e37431998e95e866d7f56a867d70cac9a1045,2,006-367 006-371
 body_sha256,ef23ea20dbfc512e40d02207a9245d93b2f626b108ae1301b0acab22caddba7a,2,010-319 2022-6:171
 body_sha256,f52cad8c1e9abb5d893cf955b95956773eba5a8cb4474045c932dbae8964be0a,2,022-172 022-186
+body_sha256,f89a9c01955d13cf3c377f5b4cbf28c8b403ce9325e351e8f78f7dc777b1ef8c,2,006-348 008-447
 body_sha256,fb097bbdd59bce0add127597f9c405ca18cfb9b69b4af21949a7853bb6347ec0,2,010-370 026-231
 body_sha256,fd73a1cc647bcd114cfcb53cbad26fa6b8f253ac0cb59934a656cfc2912f7baa,2,008-211 022-089
 body_sha256,fe9e8d6816bc77fc632bcc6315bc9a738623ff85ad7574d07db11eaed30702c0,2,008-063 008-066
@@ -93,6 +122,7 @@ passage_key,0a4d4ffd3dca3897f51b,2,009-148 017-107
 passage_key,0ab200246ced3b69d43f,2,009-426 017-151
 passage_key,0b14c826febc9f919ece,2,007-387 011-282
 passage_key,0b8c2f3f10bd3572b8ce,2,011-257 017-121
+passage_key,0d423427c52e7c4a3371,2,006-099 009-273
 passage_key,0e0e852455b220014a49,2,009-302 009-308
 passage_key,0e408fc7ecbac7cc2b8e,2,006-096 010-232
 passage_key,0e59adf4d8256565cfda,2,006-429 009-443
@@ -110,6 +140,8 @@ passage_key,1366d023d02806b0ceb4,2,006-289 016-359
 passage_key,1390d803289b64b42b23,2,006-243 009-099
 passage_key,14ae4f06641324972694,2,017-271 2018-6:233
 passage_key,151153ce8e72459dc241,4,006-444 006-446 007-003 016-421
+passage_key,166717bbd86cada3996d,2,006-095 011-112
+passage_key,16b0bdb7f7f1dcd9d4e9,2,007-196 017-012
 passage_key,1733dab605bf5b354028,2,007-079 008-033
 passage_key,1775f1542663d9fc24bf,2,009-227 017-122
 passage_key,17dc0ca03390fd0c5b23,2,010-263 017-201
@@ -122,6 +154,7 @@ passage_key,1db9421b113d9e74c641,2,006-372 016-415
 passage_key,1e4b2117201f35ad021c,2,008-109 2026-6:101
 passage_key,1efe8110492e3d827668,2,006-076 006-104
 passage_key,1f4d6843a58ed0cdc636,2,007-366 017-035
+passage_key,1f6deb340152c37b582b,2,008-050 017-061
 passage_key,206475901e6319993aea,2,026-359 2017-0:64
 passage_key,20f29139835c67e884e6,2,011-123 017-265
 passage_key,22cb47ae635077f34f3c,2,009-240 017-117
@@ -140,6 +173,7 @@ passage_key,2a52b6ac4849a5eb1493,2,008-087 009-289
 passage_key,2abe954aeea15121f73a,2,008-339 017-080
 passage_key,2aea4cbdc1a65228e6c7,2,008-048 016-443
 passage_key,2b449d7a37f96ce05545,2,006-130 006-283
+passage_key,2bdeb0107a3c598b82c7,2,011-209 016-433
 passage_key,2c8e5271a4f6c48984bc,2,007-170 017-008
 passage_key,2ded43d2edee989d100f,2,017-053 2025-6:289
 passage_key,2e80e1e4cc5a62595d1b,2,008-355 008-356
@@ -154,12 +188,14 @@ passage_key,33a91f5acb0405921476,2,2017-6:197 2023-6:233
 passage_key,35421f887df292a29b71,2,010-363 2024-6:53
 passage_key,35464c2ec9c9924569d2,2,011-023 017-238
 passage_key,35d375fb06f9801cfa10,2,010-001 2025-6:316
+passage_key,36f5f5ebaee7da64e596,2,010-131 010-132
 passage_key,376f863b9e775073e7b0,2,006-277 010-337
 passage_key,37c00f8ae44141cbbb06,2,009-040 017-099
 passage_key,37d54cb9d891d629b65c,2,006-137 016-393
 passage_key,38341f8e14053e594946,2,009-373 017-137
 passage_key,391b607753a321473bf5,2,011-028 017-108
 passage_key,3979f0bf45755598be1d,2,011-076 022-368
+passage_key,3afbea07265689d70d2e,2,008-327 009-215
 passage_key,3b785c43f04d5d03f77d,2,007-197 017-011
 passage_key,3f1dc4a2d498bb3ccaec,2,005-421 2025-0:103
 passage_key,3f74c683fc4c3480cb78,2,009-399 010-286
@@ -174,6 +210,7 @@ passage_key,44ddb1a5f4f607dbf1ff,2,007-450 017-057
 passage_key,45073b8e3e2cb1341dbb,2,011-273 017-284
 passage_key,45d3092183fca8995cb1,2,006-002 006-245
 passage_key,478907c7ab637bf247d2,2,007-345 2025-6:38
+passage_key,47e6eb9e16484fad3817,2,008-075 009-231
 passage_key,4860aebabdd8e97a157a,2,007-156 016-437
 passage_key,48faef94186fa287a193,2,031-160 032-275
 passage_key,49b1c69d669ca8332dcd,2,006-050 010-084
@@ -186,18 +223,21 @@ passage_key,4d53905b4fd7710c382f,2,009-251 017-119
 passage_key,4d56abe2a7d55be1e35f,2,006-057 007-222
 passage_key,4d5ae6f6c1c6154ee6bd,2,011-113 017-258
 passage_key,4dd284b2e87000068de5,2,016-348 016-384
+passage_key,4e045a6a0510559361a2,2,008-389 017-087
 passage_key,5036546205c4740e03ee,2,006-133 2025-6:248
 passage_key,54004cbdf42cb7b5d4f9,2,008-063 008-066
 passage_key,544782f532bc05a0b6aa,2,2021-6:285 2021-6:286
 passage_key,55d684fce5c646b8dd0a,2,007-124 016-445
 passage_key,57248f9e9700ede94618,2,011-228 2020-6:229
+passage_key,575e6256168783a885b3,2,008-330 009-415
 passage_key,57a377635e3bfabb3dc9,2,010-284 017-204
-passage_key,594d7d1edf95d8d7ab63,2,010-004 017-153
+passage_key,594d7d1edf95d8d7ab63,3,010-004 010-007 017-153
 passage_key,5ab22a36c0a2ca2048ae,2,006-054 006-189
 passage_key,5b61b2b1ae0a2d05cc98,2,006-142 016-395
 passage_key,5b6a4786e42971082343,2,029-340 2020-6:106
 passage_key,5c00d788517477a01757,2,008-247 008-261
 passage_key,5c255da88384ede1ca48,2,007-075 2023-6:297
+passage_key,5d4b7e6a778fc1a63fd3,2,007-438 017-056
 passage_key,5d61a6c080b7d35e6ba3,2,007-041 007-042
 passage_key,5f40ceb7433ea678088c,2,007-449 017-054
 passage_key,6028afb054a0f229c2c5,2,006-305 016-399
@@ -205,18 +245,23 @@ passage_key,604e946e9872ac91193d,2,008-019 009-270
 passage_key,611399b8d11933fcbf00,2,007-193 008-402
 passage_key,61363b5b751758706b9d,2,011-013 017-237
 passage_key,6159da0199dc6bead8e1,2,007-327 011-148
+passage_key,61e219c222c62015f133,2,009-439 017-249
 passage_key,62a4d5e4308cc9528cd6,2,006-244 2026-6:85
 passage_key,62b101cd0cbaf24db1a9,2,2017-6:177 2024-6:213
 passage_key,630c9ab781e4eced23da,2,007-414 010-427
 passage_key,63389d020074c7d2d947,2,008-154 010-316
+passage_key,63550ef543689ba63e2e,2,007-081 009-274
 passage_key,64a4de4bbaddb055e04c,2,2018-0:18 2018-0:24
 passage_key,658601d0d76e32199403,2,011-143 2024-6:276
 passage_key,667ac0999f355f4c849e,2,010-344 010-349
+passage_key,66f09a746017b645c638,2,022-036 022-343
 passage_key,67a6d124b59d5885519a,2,006-049 016-355
 passage_key,6825109745150196be52,2,016-363 2019-6:118
 passage_key,68a4554bf381490f740c,2,010-331 011-059
+passage_key,68e8a89f854e2da77797,2,008-373 008-376
 passage_key,696510bbebbd26755131,2,007-121 016-367
 passage_key,69ebe8280fd6ca34e6a3,2,006-397 010-120
+passage_key,6a36b2e22f15079cf2cd,2,008-382 017-086
 passage_key,6a7af70cadf3df85eef4,2,006-107 007-073
 passage_key,6abfe9bbda64d605d383,2,006-214 016-377
 passage_key,6addf79f1197a32a4055,2,009-036 017-097
@@ -226,17 +271,20 @@ passage_key,6cd5f7a1e28b8488aa35,2,007-036 016-431
 passage_key,6de09ecdbf077366756d,2,006-206 006-265
 passage_key,6df5aca9125421523cb5,2,016-394 2026-0:81
 passage_key,6f381c835b20028ae60d,2,008-309 017-077
+passage_key,6f6a8017a31b65223862,2,010-371 022-237
 passage_key,6f891e539c79564e0982,2,006-026 009-238
 passage_key,6fa1a2d8d0eaaa4a1ad1,2,006-070 006-260
 passage_key,70a674f99df303391437,2,006-287 016-402
 passage_key,70c104de07b70e07be07,2,006-035 016-351
 passage_key,70dc4bcf0aa9870a8cf4,2,008-047 2026-6:106
 passage_key,7159ec2353dc75ed144a,2,007-059 2023-6:284
+passage_key,7216ad23516b3282dcb9,2,009-326 017-127
 passage_key,7232c7d48def8722fd0a,2,006-259 007-402
 passage_key,72b8737099c7ff60bab2,2,006-007 008-449
 passage_key,72c967e12c896dc63cde,2,009-318 2025-6:286
 passage_key,73937cc8877b6835a571,2,010-429 2025-6:332
 passage_key,73b2e2dc4eb1f6b5a5ef,2,009-110 2019-6:282
+passage_key,7546969b00967900189f,2,006-205 016-386
 passage_key,758ac52ea420821f9aa0,2,016-385 2025-6:102
 passage_key,760ba4c10ec6f8c7053c,2,008-384 017-084
 passage_key,76978409dc4df0ea6a63,2,008-409 017-088
@@ -262,33 +310,46 @@ passage_key,7fe8f63acef9fffbd7b2,2,010-109 010-122
 passage_key,807e0085853f177db9b7,2,006-172 016-370
 passage_key,816a04f248fd087fcdf4,2,010-321 017-209
 passage_key,8330c713a518b1db1115,2,007-242 017-017
+passage_key,8341eaa2efeeca87cfcf,2,009-381 017-134
 passage_key,843b1ccf86be85b778ff,2,006-196 016-376
 passage_key,84a00f4c7d83533807b1,2,009-035 2025-6:32
 passage_key,85ce905734be06eee0fd,2,009-112 011-204
 passage_key,873e9fec1f9bbba9a5e3,2,007-120 016-447
 passage_key,8783021963dd1f88ca25,2,008-051 009-254
 passage_key,87c412e6bc599134c875,2,007-375 017-036
+passage_key,8825a0ba32a897be4618,2,011-160 2018-6:230
+passage_key,892874682ec42f4a2144,2,017-141 2020-6:241
 passage_key,89522ec4a0dfd033d904,2,011-240 017-279
 passage_key,89a38b6ce8e67dee4bc0,2,009-232 010-397
 passage_key,8a1be20520843b48a39e,2,009-224 009-255
+passage_key,8ab8d749e7fb5331c43e,2,007-279 017-027
 passage_key,8b83662c418e65185684,2,007-211 016-390
+passage_key,8be14de1cbcd2ad0a8a2,2,007-413 010-094
 passage_key,8ceb5a50967483ccaa7e,2,006-016 017-215
 passage_key,8e75dd7c02cf5500729a,2,011-244 011-245
 passage_key,8f64d149f578a80d2d7b,2,010-293 017-208
 passage_key,8fb3deacb5d6cf0d6c18,3,005-448 007-076 007-409
 passage_key,914a87edba655ed9b661,2,007-098 007-321
 passage_key,914d05c2417edc2b0746,2,006-345 016-411
+passage_key,9206d18ad2f5d3a861f8,2,009-203 009-205
 passage_key,9247addb60f8e108584f,2,006-020 006-066
+passage_key,926446ead212c045689f,2,007-422 017-055
 passage_key,930de9b3594d0d032025,2,008-103 016-441
+passage_key,9341d75596403d52f3e8,2,011-203 017-275
 passage_key,93dff0c2673ee4db6996,2,007-023 016-430
 passage_key,948a8655b46927b93151,2,010-413 017-228
+passage_key,95e0d97a6423059bf854,2,022-070 022-222
 passage_key,9604620765d133021dd6,2,009-323 017-128
 passage_key,960fd5646afa32311083,2,006-155 016-369
 passage_key,968ae4f29b88c449a48f,2,008-259 011-073
 passage_key,98025d86244ff7f522a9,2,007-101 007-277
 passage_key,987672e8d5beccfc5bfb,2,008-440 026-256
 passage_key,98bfa9276ad656654262,2,2017-6:25 2017-6:26
+passage_key,994b2faf697722106ede,2,010-437 2018-6:21
+passage_key,9afed3875c9d95962103,2,008-039 011-173
+passage_key,9b0ddc14784c8a7695cf,2,010-070 017-163
 passage_key,a0cbb945595acb28535c,2,011-083 017-252
+passage_key,a12f65f87d78b70a6b39,2,009-259 2023-0:71
 passage_key,a2265b1964979f8a09e8,2,008-298 017-076
 passage_key,a28e55df24919624b995,2,009-299 009-313
 passage_key,a2ac325a3ea9059f4563,2,009-136 011-129
@@ -296,6 +357,7 @@ passage_key,a2affad722d3f7461c76,2,009-137 009-241
 passage_key,a3bd0a75389f1ec21e2e,2,011-141 017-267
 passage_key,a59906a75d1edf78020c,2,031-357 031-365
 passage_key,a7040ccd0ec617dab7da,2,011-011 017-236
+passage_key,a727e62f4f3d51c8816f,2,008-137 016-349
 passage_key,a759922046beab5c9edf,2,006-325 016-412
 passage_key,a78a63714d58f735a6b8,2,009-064 017-101
 passage_key,a7c03db0c6edb41e3a4c,2,009-013 010-090
@@ -312,8 +374,10 @@ passage_key,ac0f933040cbc7153b35,2,007-021 2026-6:301
 passage_key,acf3e98328301d2188bd,2,006-073 006-252
 passage_key,ad50afde4af5ad8f7a01,2,009-334 017-129
 passage_key,addfaa3986fa16d15696,2,2022-0:63 2022-0:69
+passage_key,af7128cfac313953b7b9,2,022-185 022-309
 passage_key,b081137ed4a0313c60ca,2,006-131 2025-6:7
 passage_key,b0be55e3756e78e45516,2,006-009 009-269
+passage_key,b1449100a6508a1cc94c,2,007-259 017-023
 passage_key,b16616b036731dc6fbaa,2,011-241 017-280
 passage_key,b1b39fa642ed539ef2b5,2,011-139 016-358
 passage_key,b30bf8b4b1b78a5990a0,2,011-221 017-276
@@ -325,6 +389,7 @@ passage_key,b525305478885197328d,2,009-116 017-106
 passage_key,b676122470ac87043c30,2,007-108 008-090
 passage_key,b6ba6b605d8a3b20aec0,2,2026-6:226 2026-6:227
 passage_key,b88924a86fb345f279ef,2,027-373 2025-0:70
+passage_key,b8d6e01924ee1fdd2e4c,2,021-450 022-168
 passage_key,b90742869f6b4660689d,2,006-428 007-048
 passage_key,ba01dd5a4e9b59171040,2,010-023 010-063
 passage_key,ba4447512c3149253923,2,006-256 007-411
@@ -334,6 +399,7 @@ passage_key,bcffdbd9e47dd535ff18,2,016-347 2025-0:109
 passage_key,bd84c1a0b92fcaa5c78d,2,006-135 2025-6:182
 passage_key,be8dc686e734ad3a18de,2,006-357 006-365
 passage_key,bee5e10591184513ace1,2,006-290 016-398
+passage_key,bf04936c54a73cd699e8,2,009-218 009-250
 passage_key,bfbb33b33406cc91dde0,2,006-014 016-392
 passage_key,c146b4f08ac4a9dbca2e,2,008-045 017-013
 passage_key,c18e2af5a169e57e2166,2,007-062 008-220
@@ -362,6 +428,7 @@ passage_key,d0fc0a4323af4dc914df,2,010-267 2024-6:77
 passage_key,d1a42ebb4adf081201c4,2,008-122 017-069
 passage_key,d21bb6c95b730568148d,2,006-258 2023-6:219
 passage_key,d26265e063706f01acd4,2,007-151 017-002
+passage_key,d2b024f3eae4e5deec31,2,009-262 017-118
 passage_key,d411a880db3634a8d4d5,3,009-383 009-384 009-387
 passage_key,d47d9cd7b2d8627b957e,2,017-126 2024-6:290
 passage_key,d4ed17c2843cb99193a2,2,007-248 017-016
@@ -374,6 +441,7 @@ passage_key,d84b5c33f4f3c68f787d,2,006-367 006-371
 passage_key,d88d8143646bd7267dae,2,007-014 007-105
 passage_key,d89dbcff38cbf3bfb6e3,2,006-082 009-109
 passage_key,d8c93708ea7f095b7a10,2,017-269 2024-6:271
+passage_key,d8f349c0c3b52b527399,2,007-254 017-024
 passage_key,d9807202ea9e67d98bf0,2,007-252 017-018
 passage_key,d9a8ba13dd31108d1ac0,2,017-085 2026-6:245
 passage_key,db4a1589487a2020d1b5,2,007-067 009-440
@@ -381,15 +449,18 @@ passage_key,db576aabb4ab5a128057,2,007-161 017-007
 passage_key,db766e8d70c7214e5f32,2,011-035 011-036
 passage_key,db8f57234fbcea7f9394,2,2023-0:15 2023-0:8
 passage_key,dc47223a621fa04f0f22,2,009-005 017-091
+passage_key,dc7e6ebe13078921312e,2,011-181 017-272
 passage_key,dd457c60ce63af3eac5f,2,029-048 2020-0:112
 passage_key,de09301fdbc60bf9f5c2,2,007-426 009-316
 passage_key,de65aa51bb5a67d566d8,2,005-437 005-441
+passage_key,de9c421c8f07fb4bf5d6,2,009-353 011-195
 passage_key,dfc6b86d45688d0efa76,2,010-417 2024-6:19
 passage_key,dffef13c8a885f1bc81c,2,006-091 007-061
 passage_key,e133930f81e8727fbdf2,2,010-340 017-213
 passage_key,e19af61056431ad15555,2,005-428 2024-0:102
 passage_key,e20aef0665dd386cc676,2,011-237 011-238
 passage_key,e2785a58db165cd58231,2,011-098 017-254
+passage_key,e31e316c64bacdb5498c,2,006-141 017-144
 passage_key,e347eb1e328884bf752d,2,007-427 2024-6:285
 passage_key,e3c8b91db46147bbe444,2,006-239 009-189
 passage_key,e46dcf1dd298261fa33f,2,009-360 017-133
@@ -407,6 +478,7 @@ passage_key,ebb035240eadedc376c5,2,006-060 007-066
 passage_key,ebcc950a7dfd7a89a644,2,006-275 009-275
 passage_key,ebfc7ab310185d50c517,2,007-419 2024-6:284
 passage_key,ec26969b0a897ade9f73,2,2020-6:282 2020-6:293
+passage_key,ed7cb117b8390504966d,2,025-092 025-156
 passage_key,ee0d1941fca49bf98e58,2,010-375 016-440
 passage_key,ee546017d77496337105,2,008-239 009-278
 passage_key,ee5556035ede3b88ceb0,2,011-130 017-264
@@ -427,13 +499,16 @@ passage_key,f78cc57c16a97f6d4a45,2,010-319 2022-6:171
 passage_key,f7cdcd83a411606b9bef,2,2022-6:325 2022-6:329
 passage_key,f8dcb4d3931d9546e9fb,2,009-076 011-016
 passage_key,f98f23b0b7841b0e06e2,2,006-434 008-084
+passage_key,f9d1b3e08555ae7e5327,2,006-097 009-449
 passage_key,f9dd9dabd36a91696f2b,2,007-126 2024-6:20
 passage_key,faa29d9180e793280d2b,2,006-078 2020-6:214
 passage_key,fad86267d0bda5739dcd,2,010-266 2026-6:70
+passage_key,fb0dbbf7c76c0cbd709d,2,006-038 010-049
 passage_key,fb91d7c2d4fedc9e721b,2,011-147 017-266
 passage_key,fc945f05493540d7171a,2,007-341 2026-6:29
 passage_key,fcb32248587d863aefaf,2,006-171 016-371
 passage_key,fce08b1534957e3123a9,2,008-108 2022-6:106
+passage_key,fcfc3e1c7c50ca166f50,2,009-394 017-143
 passage_key,fdd8eb7e29e72ba67f1f,2,008-387 009-405
 passage_key,fe234a679b370631f874,2,011-114 017-257
 passage_key,fe4356f0e655017fe296,2,010-333 2026-6:177
@@ -441,20 +516,30 @@ passage_key,fe46791e9dd7a3bc79f0,2,006-094 009-448
 passage_key,ff61d583485916c71592,2,008-098 017-066
 publication_day_and_place_hint,2017-10-04 baghpat,2,007-077 017-190
 publication_day_and_place_hint,2018-01-10 meerut,2,010-104 027-310
+publication_day_and_place_hint,2018-02-03 meerut,2,007-413 010-094
+publication_day_and_place_hint,2018-02-04 bareilly,2,011-160 2018-6:230
 publication_day_and_place_hint,2018-02-04 bulandshahr,2,026-359 2017-0:64
 publication_day_and_place_hint,2018-02-04 lucknow,2,026-359 2017-0:64
+publication_day_and_place_hint,2018-02-04 moradabad,2,011-160 2018-6:230
+publication_day_and_place_hint,2018-02-04 rampur,2,011-160 2018-6:230
 publication_day_and_place_hint,2018-02-04 saharanpur,2,026-359 2017-0:64
 publication_day_and_place_hint,2018-02-04 shamli,2,026-359 2017-0:64
+publication_day_and_place_hint,2018-02-04 sitapur,2,011-160 2018-6:230
 publication_day_and_place_hint,2018-02-05 lakhimpur-kheri,3,017-271 2018-6:219 2018-6:233
 publication_day_and_place_hint,2018-02-05 sitapur,2,017-271 2018-6:233
 publication_day_and_place_hint,2018-04-30 rampur,2,017-227 2018-6:7
+publication_day_and_place_hint,2018-08-04 mathura,2,006-038 010-049
+publication_day_and_place_hint,2018-09-16 meerut,2,010-437 2018-6:21
+publication_day_and_place_hint,2018-09-16 muzaffarnagar,2,010-437 2018-6:21
+publication_day_and_place_hint,2018-09-16 saharanpur,2,010-437 2018-6:21
+publication_day_and_place_hint,2018-09-16 shamli,2,010-437 2018-6:21
 publication_day_and_place_hint,2018-11-22 gautam-buddha-nagar,3,027-104 027-117 027-138
 publication_day_and_place_hint,2018-11-27 meerut,2,027-294 027-307
 publication_day_and_place_hint,2019-01-06 muzaffarnagar,2,011-076 022-368
 publication_day_and_place_hint,2019-05-29 ayodhya,2,028-040 2019-6:210
-publication_day_and_place_hint,2019-05-29 barabanki,4,028-040 028-096 2019-6:208 2019-6:210
+publication_day_and_place_hint,2019-05-29 barabanki,5,022-063 028-040 028-096 2019-6:208 2019-6:210
 publication_day_and_place_hint,2019-05-29 hapur,2,028-096 2019-6:210
-publication_day_and_place_hint,2019-05-29 lucknow,3,028-040 028-096 2019-6:210
+publication_day_and_place_hint,2019-05-29 lucknow,4,022-063 028-040 028-096 2019-6:210
 publication_day_and_place_hint,2019-05-31 amethi,2,028-010 2019-6:185
 publication_day_and_place_hint,2019-06-08 baghpat,2,028-064 028-068
 publication_day_and_place_hint,2019-06-08 ghaziabad,2,028-064 028-068
@@ -476,6 +561,9 @@ publication_day_and_place_hint,2020-07-07 ambedkar-nagar,2,007-214 007-215
 publication_day_and_place_hint,2020-07-07 bhadohi,4,007-212 007-214 007-215 2020-6:324
 publication_day_and_place_hint,2020-07-07 prayagraj,3,007-212 007-214 007-215
 publication_day_and_place_hint,2020-07-07 varanasi,4,007-212 007-214 007-215 2020-6:324
+publication_day_and_place_hint,2020-07-24 baghpat,2,022-036 022-343
+publication_day_and_place_hint,2020-07-24 meerut,2,022-036 022-343
+publication_day_and_place_hint,2020-07-24 muzaffarnagar,2,022-036 022-343
 publication_day_and_place_hint,2020-07-26 baghpat,2,022-032 029-140
 publication_day_and_place_hint,2020-07-26 shamli,2,022-032 030-273
 publication_day_and_place_hint,2020-07-31 aligarh,2,006-023 006-092
@@ -490,6 +578,10 @@ publication_day_and_place_hint,2020-09-04 ghaziabad,2,006-361 016-416
 publication_day_and_place_hint,2020-09-06 bulandshahr,2,029-257 029-263
 publication_day_and_place_hint,2020-09-15 sitapur,2,011-228 2020-6:229
 publication_day_and_place_hint,2020-09-15 sultanpur,2,011-228 2020-6:229
+publication_day_and_place_hint,2020-09-17 gonda,2,022-070 022-222
+publication_day_and_place_hint,2020-09-17 gorakhpur,2,022-070 022-222
+publication_day_and_place_hint,2020-09-17 lucknow,2,022-070 022-222
+publication_day_and_place_hint,2020-09-17 varanasi,2,022-070 022-222
 publication_day_and_place_hint,2020-11-28 deoria,3,006-266 2020-6:280 2020-6:281
 publication_day_and_place_hint,2020-11-28 rampur,3,006-266 2020-6:280 2020-6:281
 publication_day_and_place_hint,2020-12-24 meerut,2,030-210 2020-6:305
@@ -545,12 +637,16 @@ publication_day_and_place_hint,2022-05-04 prayagraj,2,010-319 2022-6:171
 publication_day_and_place_hint,2022-07-24 lucknow,2,2022-0:57 2022-0:69
 publication_day_and_place_hint,2022-09-11 bhadohi,2,2022-0:92 2022-6:320
 publication_day_and_place_hint,2022-09-11 varanasi,2,2022-0:92 2022-6:320
+publication_day_and_place_hint,2022-09-15 lakhimpur-kheri,2,009-366 2022-6:239
 publication_day_and_place_hint,2022-09-23 agra,2,007-062 008-220
 publication_day_and_place_hint,2022-09-23 firozabad,2,007-062 008-220
 publication_day_and_place_hint,2022-09-23 gautam-buddha-nagar,2,007-062 008-220
 publication_day_and_place_hint,2022-09-23 mainpuri,2,007-062 008-220
+publication_day_and_place_hint,2022-09-24 azamgarh,2,025-395 2022-6:189
 publication_day_and_place_hint,2022-12-17 azamgarh,2,2022-0:81 2022-6:332
+publication_day_and_place_hint,2023-02-27 lucknow,2,010-318 010-335
 publication_day_and_place_hint,2023-04-14 gorakhpur,2,008-441 2023-0:79
+publication_day_and_place_hint,2023-05-25 rampur,2,009-358 022-221
 publication_day_and_place_hint,2023-06-16 kanpur-dehat,2,2023-0:56 2023-0:66
 publication_day_and_place_hint,2023-06-29 amethi,2,2023-6:192 2023-6:312
 publication_day_and_place_hint,2023-07-06 deoria,2,009-304 2023-6:283
@@ -580,10 +676,14 @@ publication_day_and_place_hint,2023-12-23 kushinagar,2,007-059 2023-6:284
 publication_day_and_place_hint,2023-12-23 moradabad,2,007-059 2023-6:284
 publication_day_and_place_hint,2023-12-23 rampur,2,007-059 2023-6:284
 publication_day_and_place_hint,2023-12-24 kanpur-dehat,2,2023-0:63 2023-0:65
-publication_day_and_place_hint,2023-12-25 kannauj,2,009-202 2023-6:123
+publication_day_and_place_hint,2023-12-25 kannauj,4,009-202 009-203 009-205 2023-6:123
 publication_day_and_place_hint,2023-12-26 kannauj,5,016-363 030-072 2019-6:118 2019-6:122 2023-6:128
 publication_day_and_place_hint,2023-12-26 muzaffarnagar,4,016-363 030-072 2019-6:118 2019-6:122
+publication_day_and_place_hint,2023-12-29 gautam-buddha-nagar,2,006-097 009-449
 publication_day_and_place_hint,2024-01-01 amethi,2,2024-6:198 2024-6:201
+publication_day_and_place_hint,2024-01-01 gonda,2,008-389 017-087
+publication_day_and_place_hint,2024-01-01 lucknow,2,008-389 017-087
+publication_day_and_place_hint,2024-01-01 maharajganj,2,008-389 017-087
 publication_day_and_place_hint,2024-01-03 rampur,2,010-363 2024-6:53
 publication_day_and_place_hint,2024-01-05 amethi,2,006-110 2024-6:203
 publication_day_and_place_hint,2024-01-05 gonda,2,006-110 2024-6:203
@@ -605,19 +705,20 @@ publication_day_and_place_hint,2024-06-12 barabanki,2,2017-6:177 2024-6:213
 publication_day_and_place_hint,2024-06-12 gonda,2,2017-6:177 2024-6:213
 publication_day_and_place_hint,2024-06-12 lucknow,2,2017-6:177 2024-6:213
 publication_day_and_place_hint,2024-06-12 sant-kabir-nagar,2,2024-6:269 2024-6:272
+publication_day_and_place_hint,2024-06-20 etawah,2,009-409 009-424
 publication_day_and_place_hint,2024-06-20 mathura,2,007-076 007-409
-publication_day_and_place_hint,2024-06-20 pilibhit,2,009-424 2024-6:71
-publication_day_and_place_hint,2024-06-21 saharanpur,2,010-417 2024-6:19
+publication_day_and_place_hint,2024-06-20 pilibhit,3,009-409 009-424 2024-6:71
+publication_day_and_place_hint,2024-06-21 saharanpur,3,010-417 011-161 2024-6:19
 publication_day_and_place_hint,2024-06-22 azamgarh,2,006-305 016-399
 publication_day_and_place_hint,2024-06-23 pilibhit,2,010-267 2024-6:77
-publication_day_and_place_hint,2024-06-24 etawah,2,010-004 017-153
-publication_day_and_place_hint,2024-06-24 mainpuri,2,010-004 017-153
+publication_day_and_place_hint,2024-06-24 etawah,3,010-004 010-007 017-153
+publication_day_and_place_hint,2024-06-24 mainpuri,3,010-004 010-007 017-153
 publication_day_and_place_hint,2024-06-25 hamirpur,2,006-241 2024-6:146
 publication_day_and_place_hint,2024-06-25 jalaun,2,006-241 2024-6:146
 publication_day_and_place_hint,2024-06-25 unnao,2,011-257 017-121
 publication_day_and_place_hint,2024-06-27 kannauj,2,006-058 007-204
 publication_day_and_place_hint,2024-06-30 rampur,2,2024-6:49 2024-6:51
-publication_day_and_place_hint,2024-07-24 deoria,2,007-422 007-423
+publication_day_and_place_hint,2024-07-24 deoria,3,007-422 007-423 017-055
 publication_day_and_place_hint,2024-08-07 jaunpur,2,016-428 2024-6:305
 publication_day_and_place_hint,2024-08-22 gonda,2,009-299 009-313
 publication_day_and_place_hint,2024-08-22 kushinagar,2,009-299 009-313
@@ -626,18 +727,31 @@ publication_day_and_place_hint,2024-08-22 varanasi,2,009-299 009-313
 publication_day_and_place_hint,2024-08-30 gorakhpur,2,010-039 017-157
 publication_day_and_place_hint,2024-09-03 amethi,2,2024-6:206 2024-6:207
 publication_day_and_place_hint,2024-09-03 sultanpur,3,2024-6:205 2024-6:206 2024-6:207
+publication_day_and_place_hint,2024-09-06 amethi,2,009-125 011-226
 publication_day_and_place_hint,2024-09-06 ayodhya,2,2024-6:224 2024-6:227
+publication_day_and_place_hint,2024-09-06 jaunpur,2,009-125 011-226
+publication_day_and_place_hint,2024-09-06 prayagraj,3,009-125 011-226 2024-6:227
+publication_day_and_place_hint,2024-09-06 raebareli,2,009-125 011-226
 publication_day_and_place_hint,2024-09-10 sultanpur,2,009-146 026-033
 publication_day_and_place_hint,2024-09-11 kushinagar,2,009-324 009-341
 publication_day_and_place_hint,2024-09-14 lucknow,2,017-281 2024-6:242
 publication_day_and_place_hint,2024-09-23 kannauj,2,2024-6:124 2024-6:126
 publication_day_and_place_hint,2024-09-24 basti,2,008-355 008-356
-publication_day_and_place_hint,2024-09-24 ghazipur,2,008-355 008-356
+publication_day_and_place_hint,2024-09-24 gautam-buddha-nagar,2,022-185 022-309
+publication_day_and_place_hint,2024-09-24 ghazipur,4,008-355 008-356 022-185 022-309
 publication_day_and_place_hint,2024-09-24 gonda,2,008-355 008-356
-publication_day_and_place_hint,2024-09-24 kushinagar,2,008-355 008-356
+publication_day_and_place_hint,2024-09-24 kushinagar,4,008-355 008-356 022-185 022-309
+publication_day_and_place_hint,2024-09-24 unnao,2,022-185 022-309
+publication_day_and_place_hint,2024-10-01 ayodhya,2,021-450 022-168
+publication_day_and_place_hint,2024-10-01 mirzapur,2,021-450 022-168
+publication_day_and_place_hint,2024-10-01 raebareli,2,021-450 022-168
+publication_day_and_place_hint,2024-10-01 varanasi,2,021-450 022-168
 publication_day_and_place_hint,2024-10-19 lakhimpur-kheri,3,010-023 010-063 2024-6:245
 publication_day_and_place_hint,2024-10-19 mainpuri,2,010-023 010-063
 publication_day_and_place_hint,2024-10-19 mathura,2,010-023 010-063
+publication_day_and_place_hint,2024-11-13 deoria,2,007-415 022-131
+publication_day_and_place_hint,2024-11-13 gorakhpur,2,007-415 022-131
+publication_day_and_place_hint,2024-11-14 ghazipur,2,011-281 2024-0:76
 publication_day_and_place_hint,2024-11-16 bareilly,2,016-348 016-384
 publication_day_and_place_hint,2024-11-16 hardoi,2,016-348 016-384
 publication_day_and_place_hint,2024-11-16 lucknow,2,016-348 016-384
@@ -665,7 +779,11 @@ publication_day_and_place_hint,2024-12-26 maharajganj,2,017-126 2024-6:290
 publication_day_and_place_hint,2024-12-26 mirzapur,2,005-442 006-120
 publication_day_and_place_hint,2024-12-26 varanasi,2,026-007 2024-0:55
 publication_day_and_place_hint,2024-12-29 lucknow,3,2024-0:57 2024-6:177 2024-6:217
+publication_day_and_place_hint,2024-12-31 ayodhya,2,025-092 025-156
+publication_day_and_place_hint,2024-12-31 bahraich,2,025-092 025-156
 publication_day_and_place_hint,2024-12-31 bijnor,2,007-108 008-090
+publication_day_and_place_hint,2024-12-31 lucknow,2,025-092 025-156
+publication_day_and_place_hint,2024-12-31 sambhal,2,025-092 025-156
 publication_day_and_place_hint,2025-01-01 ayodhya,2,025-097 2025-6:165
 publication_day_and_place_hint,2025-01-01 bahraich,3,007-012 007-013 025-097
 publication_day_and_place_hint,2025-01-01 basti,2,007-012 007-013
@@ -679,6 +797,7 @@ publication_day_and_place_hint,2025-01-23 bareilly,2,007-121 016-367
 publication_day_and_place_hint,2025-01-23 gonda,2,007-121 016-367
 publication_day_and_place_hint,2025-01-23 sitapur,2,007-121 016-367
 publication_day_and_place_hint,2025-02-05 aligarh,2,006-033 016-352
+publication_day_and_place_hint,2025-02-13 lucknow,2,009-257 2025-6:282
 publication_day_and_place_hint,2025-02-14 ghaziabad,2,008-217 008-260
 publication_day_and_place_hint,2025-02-17 basti,2,007-047 2025-6:272
 publication_day_and_place_hint,2025-02-24 bahraich,2,006-091 007-061
@@ -688,18 +807,22 @@ publication_day_and_place_hint,2025-02-24 rampur,2,006-091 007-061
 publication_day_and_place_hint,2025-02-24 sitapur,2,006-091 007-061
 publication_day_and_place_hint,2025-02-26 etawah,2,010-018 2025-6:99
 publication_day_and_place_hint,2025-02-26 firozabad,2,010-018 2025-6:99
+publication_day_and_place_hint,2025-02-26 gorakhpur,2,009-347 2025-0:85
 publication_day_and_place_hint,2025-02-26 kannauj,2,2025-6:121 2025-6:124
 publication_day_and_place_hint,2025-02-26 mainpuri,2,010-018 2025-6:99
 publication_day_and_place_hint,2025-03-07 jaunpur,2,010-284 017-204
 publication_day_and_place_hint,2025-03-07 pratapgarh,2,010-284 017-204
 publication_day_and_place_hint,2025-03-08 bahraich,3,006-448 016-422 016-423
+publication_day_and_place_hint,2025-03-08 ballia,2,011-209 016-433
+publication_day_and_place_hint,2025-03-08 lucknow,2,011-209 016-433
 publication_day_and_place_hint,2025-03-08 moradabad,2,010-168 017-175
 publication_day_and_place_hint,2025-03-16 chandauli,2,007-391 2025-6:324
+publication_day_and_place_hint,2025-03-17 kushinagar,2,009-326 017-127
 publication_day_and_place_hint,2025-03-18 sambhal,2,005-434 2025-6:59
 publication_day_and_place_hint,2025-03-20 ghazipur,4,008-336 011-240 011-246 017-279
 publication_day_and_place_hint,2025-03-20 lucknow,4,006-269 011-240 011-246 017-279
 publication_day_and_place_hint,2025-03-25 jhansi,2,009-175 017-111
-publication_day_and_place_hint,2025-03-26 kushinagar,2,008-438 009-328
+publication_day_and_place_hint,2025-03-26 kushinagar,3,008-438 009-321 009-328
 publication_day_and_place_hint,2025-03-29 kushinagar,3,007-199 009-325 009-329
 publication_day_and_place_hint,2025-03-31 mirzapur,2,010-429 2025-6:332
 publication_day_and_place_hint,2025-04-03 agra,2,011-023 017-238
@@ -725,6 +848,9 @@ publication_day_and_place_hint,2025-04-17 gonda,2,010-370 026-231
 publication_day_and_place_hint,2025-04-17 lucknow,2,010-370 026-231
 publication_day_and_place_hint,2025-04-17 rampur,2,010-370 026-231
 publication_day_and_place_hint,2025-04-17 varanasi,2,010-370 026-231
+publication_day_and_place_hint,2025-04-23 gorakhpur,2,009-340 009-348
+publication_day_and_place_hint,2025-04-23 kushinagar,2,009-340 009-348
+publication_day_and_place_hint,2025-04-24 kushinagar,2,009-336 009-343
 publication_day_and_place_hint,2025-04-27 hapur,2,007-345 2025-6:38
 publication_day_and_place_hint,2025-04-27 sultanpur,2,007-345 2025-6:38
 publication_day_and_place_hint,2025-04-29 agra,2,009-240 017-117
@@ -739,7 +865,7 @@ publication_day_and_place_hint,2025-04-30 gautam-buddha-nagar,2,007-372 008-252
 publication_day_and_place_hint,2025-05-01 shravasti,2,006-133 2025-6:248
 publication_day_and_place_hint,2025-05-05 azamgarh,2,009-402 009-404
 publication_day_and_place_hint,2025-05-05 gonda,2,009-402 009-404
-publication_day_and_place_hint,2025-05-05 lucknow,2,009-402 009-404
+publication_day_and_place_hint,2025-05-05 lucknow,4,009-398 009-402 009-404 011-041
 publication_day_and_place_hint,2025-05-05 varanasi,2,009-402 009-404
 publication_day_and_place_hint,2025-05-09 meerut,2,008-048 016-443
 publication_day_and_place_hint,2025-05-10 meerut,4,009-011 009-028 009-036 017-097
@@ -768,6 +894,8 @@ publication_day_and_place_hint,2025-05-28 rampur,2,011-241 017-280
 publication_day_and_place_hint,2025-05-28 sitapur,3,009-419 009-426 017-151
 publication_day_and_place_hint,2025-05-28 unnao,2,011-241 017-280
 publication_day_and_place_hint,2025-05-29 ballia,2,007-034 007-040
+publication_day_and_place_hint,2025-05-30 barabanki,2,008-330 009-415
+publication_day_and_place_hint,2025-05-30 ghazipur,3,008-330 009-407 009-415
 publication_day_and_place_hint,2025-05-31 meerut,2,010-217 017-026
 publication_day_and_place_hint,2025-05-31 muzaffarnagar,2,010-217 017-026
 publication_day_and_place_hint,2025-06-02 aligarh,2,006-026 009-238
@@ -784,8 +912,13 @@ publication_day_and_place_hint,2025-06-13 deoria,5,017-053 2025-6:288 2025-6:289
 publication_day_and_place_hint,2025-06-13 kushinagar,5,017-053 2025-6:288 2025-6:289 2025-6:293 2025-6:295
 publication_day_and_place_hint,2025-06-14 gorakhpur,2,009-399 010-286
 publication_day_and_place_hint,2025-06-14 pratapgarh,4,006-135 009-399 010-286 2025-6:182
+publication_day_and_place_hint,2025-06-15 deoria,2,007-438 017-056
 publication_day_and_place_hint,2025-06-18 deoria,2,009-318 2025-6:286
-publication_day_and_place_hint,2025-06-18 gorakhpur,2,006-141 022-231
+publication_day_and_place_hint,2025-06-18 gonda,2,006-141 017-144
+publication_day_and_place_hint,2025-06-18 gorakhpur,3,006-141 017-144 022-231
+publication_day_and_place_hint,2025-06-18 lucknow,2,006-141 017-144
+publication_day_and_place_hint,2025-06-18 varanasi,2,006-141 017-144
+publication_day_and_place_hint,2025-06-21 meerut,3,008-303 010-108 017-183
 publication_day_and_place_hint,2025-06-22 gorakhpur,2,017-243 2025-6:273
 publication_day_and_place_hint,2025-06-22 sant-kabir-nagar,2,017-243 2025-6:273
 publication_day_and_place_hint,2025-06-23 budaun,2,021-382 022-095
@@ -836,6 +969,8 @@ publication_day_and_place_hint,2025-07-23 kanpur-dehat,2,006-048 010-081
 publication_day_and_place_hint,2025-07-23 mau,2,006-048 010-081
 publication_day_and_place_hint,2025-07-25 gautam-buddha-nagar,4,008-166 008-229 010-233 017-239
 publication_day_and_place_hint,2025-07-25 sambhal,2,010-233 017-239
+publication_day_and_place_hint,2025-07-31 bulandshahr,2,009-218 009-250
+publication_day_and_place_hint,2025-07-31 kanpur-dehat,2,009-218 009-250
 publication_day_and_place_hint,2025-08-01 deoria,2,008-013 2017-6:243
 publication_day_and_place_hint,2025-08-01 kushinagar,2,008-013 2017-6:243
 publication_day_and_place_hint,2025-08-02 prayagraj,2,009-436 010-310
@@ -870,6 +1005,9 @@ publication_day_and_place_hint,2025-09-21 rampur,2,008-427 008-434
 publication_day_and_place_hint,2025-09-22 hamirpur,2,009-005 017-091
 publication_day_and_place_hint,2025-09-23 bahraich,2,006-441 009-271
 publication_day_and_place_hint,2025-09-28 bulandshahr,2,007-375 017-036
+publication_day_and_place_hint,2025-09-28 gorakhpur,2,010-371 022-237
+publication_day_and_place_hint,2025-09-28 moradabad,2,010-371 022-237
+publication_day_and_place_hint,2025-09-28 rampur,2,010-371 022-237
 publication_day_and_place_hint,2025-09-29 ballia,2,008-348 017-082
 publication_day_and_place_hint,2025-09-29 mau,3,008-348 010-086 017-082
 publication_day_and_place_hint,2025-10-04 jaunpur,2,006-117 009-123
@@ -901,6 +1039,12 @@ publication_day_and_place_hint,2025-11-06 bahraich,4,006-431 006-435 2025-6:255 
 publication_day_and_place_hint,2025-11-06 gorakhpur,2,008-407 008-408
 publication_day_and_place_hint,2025-11-06 lakhimpur-kheri,4,006-431 006-435 2025-6:255 2025-6:257
 publication_day_and_place_hint,2025-11-06 meerut,2,006-144 007-348
+publication_day_and_place_hint,2025-11-09 aligarh,2,008-373 008-376
+publication_day_and_place_hint,2025-11-09 ghazipur,2,008-373 008-376
+publication_day_and_place_hint,2025-11-09 hathras,3,008-373 008-376 009-080
+publication_day_and_place_hint,2025-11-09 mau,2,010-070 017-163
+publication_day_and_place_hint,2025-11-09 mirzapur,2,010-070 017-163
+publication_day_and_place_hint,2025-11-09 shamli,2,008-373 008-376
 publication_day_and_place_hint,2025-11-10 deoria,3,007-044 007-447 2025-6:287
 publication_day_and_place_hint,2025-11-10 mau,2,010-001 2025-6:316
 publication_day_and_place_hint,2025-11-10 mirzapur,2,010-001 2025-6:316
@@ -942,6 +1086,7 @@ publication_day_and_place_hint,2025-12-16 bulandshahr,2,006-131 2025-6:7
 publication_day_and_place_hint,2025-12-16 ghaziabad,2,006-131 2025-6:7
 publication_day_and_place_hint,2025-12-16 meerut,2,006-131 2025-6:7
 publication_day_and_place_hint,2025-12-16 muzaffarnagar,2,006-131 2025-6:7
+publication_day_and_place_hint,2025-12-20 kannauj,2,009-192 009-206
 publication_day_and_place_hint,2025-12-21 mau,2,007-018 007-026
 publication_day_and_place_hint,2025-12-21 rampur,2,007-018 007-026
 publication_day_and_place_hint,2025-12-23 bahraich,2,2025-6:252 2025-6:263
@@ -953,15 +1098,23 @@ publication_day_and_place_hint,2025-12-27 banda,3,006-122 2025-6:153 2025-6:154
 publication_day_and_place_hint,2025-12-27 chitrakoot,3,006-122 2025-6:153 2025-6:154
 publication_day_and_place_hint,2025-12-27 jaunpur,2,006-277 010-337
 publication_day_and_place_hint,2025-12-28 raebareli,2,2025-6:191 2025-6:192
+publication_day_and_place_hint,2025-12-29 shahjahanpur,2,009-439 017-249
 publication_day_and_place_hint,2025-12-30 azamgarh,2,006-054 006-189
-publication_day_and_place_hint,2025-12-30 ghaziabad,2,008-241 017-074
+publication_day_and_place_hint,2025-12-30 ghaziabad,3,008-238 008-241 017-074
 publication_day_and_place_hint,2025-12-31 agra,3,008-098 017-066 028-181
 publication_day_and_place_hint,2025-12-31 ayodhya,2,006-014 016-392
 publication_day_and_place_hint,2025-12-31 azamgarh,2,006-014 016-392
 publication_day_and_place_hint,2026-01-03 budaun,2,009-076 011-016
 publication_day_and_place_hint,2026-01-03 mainpuri,2,006-256 007-411
 publication_day_and_place_hint,2026-01-03 sambhal,2,009-076 011-016
+publication_day_and_place_hint,2026-01-04 basti,2,011-182 011-186
+publication_day_and_place_hint,2026-01-04 sonbhadra,2,011-182 011-186
 publication_day_and_place_hint,2026-01-05 etah,2,008-014 017-065
+publication_day_and_place_hint,2026-01-05 jaunpur,2,009-353 011-195
+publication_day_and_place_hint,2026-01-05 lakhimpur-kheri,2,009-353 011-195
+publication_day_and_place_hint,2026-01-05 lucknow,2,009-353 011-195
+publication_day_and_place_hint,2026-01-05 meerut,2,006-099 009-273
+publication_day_and_place_hint,2026-01-05 sultanpur,2,009-353 011-195
 publication_day_and_place_hint,2026-01-07 bulandshahr,2,008-225 009-027
 publication_day_and_place_hint,2026-01-07 gautam-buddha-nagar,2,008-225 009-027
 publication_day_and_place_hint,2026-01-07 ghaziabad,2,008-225 009-027
@@ -976,10 +1129,15 @@ publication_day_and_place_hint,2026-01-10 sant-kabir-nagar,2,011-030 021-419
 publication_day_and_place_hint,2026-01-12 auraiya,3,006-073 006-209 006-252
 publication_day_and_place_hint,2026-01-12 basti,3,011-035 011-036 2026-6:272
 publication_day_and_place_hint,2026-01-12 etawah,3,006-073 006-209 006-252
-publication_day_and_place_hint,2026-01-12 kaushambi,2,011-035 011-036
-publication_day_and_place_hint,2026-01-12 sant-kabir-nagar,3,011-035 011-036 2026-6:272
+publication_day_and_place_hint,2026-01-12 fatehpur,2,009-298 011-032
+publication_day_and_place_hint,2026-01-12 kaushambi,3,011-032 011-035 011-036
+publication_day_and_place_hint,2026-01-12 sant-kabir-nagar,4,011-032 011-035 011-036 2026-6:272
 publication_day_and_place_hint,2026-01-12 unnao,3,006-073 006-209 006-252
+publication_day_and_place_hint,2026-01-14 amethi,2,006-115 021-422
+publication_day_and_place_hint,2026-01-14 bahraich,2,006-115 021-422
+publication_day_and_place_hint,2026-01-14 barabanki,2,006-115 021-422
 publication_day_and_place_hint,2026-01-14 basti,2,006-164 011-176
+publication_day_and_place_hint,2026-01-14 lucknow,2,006-115 021-422
 publication_day_and_place_hint,2026-01-15 amroha,2,006-155 016-369
 publication_day_and_place_hint,2026-01-15 basti,2,006-155 016-369
 publication_day_and_place_hint,2026-01-15 moradabad,2,006-155 016-369
@@ -996,13 +1154,20 @@ publication_day_and_place_hint,2026-01-27 varanasi,2,007-211 016-390
 publication_day_and_place_hint,2026-02-07 shahjahanpur,2,009-062 009-071
 publication_day_and_place_hint,2026-02-16 bareilly,2,007-129 007-139
 publication_day_and_place_hint,2026-02-16 hardoi,2,007-129 007-139
+publication_day_and_place_hint,2026-02-22 mirzapur,2,011-181 017-272
+publication_day_and_place_hint,2026-02-22 sonbhadra,2,011-181 017-272
+publication_day_and_place_hint,2026-02-22 varanasi,2,011-181 017-272
 publication_day_and_place_hint,2026-02-25 azamgarh,2,006-325 016-412
 publication_day_and_place_hint,2026-02-26 budaun,2,007-101 007-277
 publication_day_and_place_hint,2026-02-27 budaun,2,006-102 011-137
+publication_day_and_place_hint,2026-03-04 bijnor,2,007-259 017-023
 publication_day_and_place_hint,2026-03-07 ayodhya,3,008-381 008-387 009-405
 publication_day_and_place_hint,2026-03-07 basti,3,008-381 008-387 009-405
 publication_day_and_place_hint,2026-03-07 gonda,3,008-381 008-387 009-405
 publication_day_and_place_hint,2026-03-07 lucknow,2,008-387 009-405
+publication_day_and_place_hint,2026-03-11 ghaziabad,2,008-256 008-289
+publication_day_and_place_hint,2026-03-12 lucknow,2,009-410 021-421
+publication_day_and_place_hint,2026-03-14 lucknow,2,007-116 009-070
 publication_day_and_place_hint,2026-03-15 bulandshahr,3,007-014 007-105 007-313
 publication_day_and_place_hint,2026-03-15 ghaziabad,3,007-014 007-105 007-313
 publication_day_and_place_hint,2026-03-25 bareilly,2,007-170 017-008
@@ -1062,7 +1227,9 @@ publication_day_and_place_hint,2026-05-11 deoria,2,007-426 009-316
 publication_day_and_place_hint,2026-05-11 kushinagar,2,007-426 009-316
 publication_day_and_place_hint,2026-05-11 pratapgarh,2,010-282 017-203
 publication_day_and_place_hint,2026-05-11 rampur,2,007-426 009-316
-publication_day_and_place_hint,2026-05-16 jaunpur,2,007-081 008-327
+publication_day_and_place_hint,2026-05-16 azamgarh,2,008-327 009-215
+publication_day_and_place_hint,2026-05-16 ghazipur,2,008-327 009-215
+publication_day_and_place_hint,2026-05-16 jaunpur,4,007-081 008-327 009-215 009-274
 publication_day_and_place_hint,2026-05-16 meerut,2,010-092 010-098
 publication_day_and_place_hint,2026-05-17 auraiya,2,006-021 006-146
 publication_day_and_place_hint,2026-05-17 etawah,3,006-021 006-069 006-146
@@ -1072,7 +1239,9 @@ publication_day_and_place_hint,2026-05-17 shamli,2,006-094 009-448
 publication_day_and_place_hint,2026-05-18 lakhimpur-kheri,2,009-360 017-133
 publication_day_and_place_hint,2026-05-18 sitapur,3,009-360 017-133 2026-6:119
 publication_day_and_place_hint,2026-05-19 deoria,2,007-435 007-441
+publication_day_and_place_hint,2026-05-19 farrukhabad,2,008-039 011-173
 publication_day_and_place_hint,2026-05-19 ghazipur,2,007-435 007-441
+publication_day_and_place_hint,2026-05-19 sitapur,2,008-039 011-173
 publication_day_and_place_hint,2026-05-22 jaunpur,2,009-112 011-204
 publication_day_and_place_hint,2026-05-23 lakhimpur-kheri,2,009-373 017-137
 publication_day_and_place_hint,2026-05-23 shahjahanpur,2,009-373 017-137
@@ -1080,16 +1249,26 @@ publication_day_and_place_hint,2026-05-23 sitapur,2,009-373 017-137
 publication_day_and_place_hint,2026-05-24 hapur,3,009-013 010-090 010-101
 publication_day_and_place_hint,2026-05-25 aligarh,3,006-002 006-024 006-245
 publication_day_and_place_hint,2026-05-25 amroha,2,006-002 006-245
+publication_day_and_place_hint,2026-05-25 banda,2,008-075 009-231
 publication_day_and_place_hint,2026-05-25 bulandshahr,3,006-002 006-024 006-245
+publication_day_and_place_hint,2026-05-25 fatehpur,2,008-075 009-231
 publication_day_and_place_hint,2026-05-25 hapur,3,006-002 006-024 006-245
+publication_day_and_place_hint,2026-05-25 kanpur-nagar,2,008-075 009-231
+publication_day_and_place_hint,2026-05-25 pratapgarh,2,008-075 009-231
 publication_day_and_place_hint,2026-05-26 azamgarh,2,006-126 006-129
 publication_day_and_place_hint,2026-05-26 hapur,2,007-291 009-032
 publication_day_and_place_hint,2026-05-26 sambhal,2,007-291 009-032
 publication_day_and_place_hint,2026-05-27 kanpur-dehat,2,009-225 009-246
 publication_day_and_place_hint,2026-05-28 mirzapur,2,007-414 010-427
 publication_day_and_place_hint,2026-05-28 saharanpur,2,007-414 010-427
+publication_day_and_place_hint,2026-05-29 balrampur,2,008-382 017-086
 publication_day_and_place_hint,2026-05-29 bareilly,2,007-181 010-408
+publication_day_and_place_hint,2026-05-29 gonda,2,008-382 017-086
+publication_day_and_place_hint,2026-05-30 lucknow,3,009-381 011-239 017-134
+publication_day_and_place_hint,2026-05-30 pratapgarh,2,009-381 017-134
+publication_day_and_place_hint,2026-05-30 raebareli,2,009-381 017-134
 publication_day_and_place_hint,2026-05-30 shahjahanpur,4,010-263 010-266 017-201 2026-6:70
+publication_day_and_place_hint,2026-05-30 sitapur,2,009-381 017-134
 publication_day_and_place_hint,2026-05-31 ghaziabad,2,009-406 2026-0:63
 publication_day_and_place_hint,2026-05-31 lucknow,2,009-406 2026-0:63
 publication_day_and_place_hint,2026-05-31 muzaffarnagar,2,009-406 2026-0:63
@@ -1098,11 +1277,12 @@ publication_day_and_place_hint,2026-06-02 aligarh,2,006-322 006-340
 publication_day_and_place_hint,2026-06-02 azamgarh,2,006-322 006-340
 publication_day_and_place_hint,2026-06-02 lucknow,2,006-322 006-340
 publication_day_and_place_hint,2026-06-02 mau,3,010-067 010-072 017-162
-publication_day_and_place_hint,2026-06-03 sitapur,2,009-382 011-154
+publication_day_and_place_hint,2026-06-03 sitapur,3,009-382 011-154 011-168
 publication_day_and_place_hint,2026-06-07 shravasti,3,006-105 006-275 009-275
 publication_day_and_place_hint,2026-06-10 auraiya,2,006-207 016-378
 publication_day_and_place_hint,2026-06-11 pilibhit,3,010-271 011-042 2026-6:64
 publication_day_and_place_hint,2026-06-13 amroha,2,006-171 016-371
+publication_day_and_place_hint,2026-06-13 azamgarh,2,006-308 011-276
 publication_day_and_place_hint,2026-06-13 baghpat,2,006-172 016-370
 publication_day_and_place_hint,2026-06-13 gonda,2,006-172 016-370
 publication_day_and_place_hint,2026-06-13 jalaun,2,009-098 009-101
@@ -1122,6 +1302,7 @@ publication_day_and_place_hint,2026-07-03 kaushambi,3,006-134 008-063 008-066
 publication_day_and_place_hint,2026-07-03 pratapgarh,3,006-134 008-063 008-066
 publication_day_and_place_hint,2026-07-05 mau,2,007-389 010-079
 publication_day_and_place_hint,2026-07-07 jaunpur,2,009-141 031-044
+publication_day_and_place_hint,2026-07-08 jhansi,2,009-162 009-184
 publication_day_and_place_hint,2026-07-12 firozabad,2,008-109 2026-6:101
 publication_day_and_place_hint,2026-07-13 bulandshahr,2,2026-6:37 2026-6:41
 publication_day_and_place_hint,2026-07-13 gautam-buddha-nagar,2,2026-6:37 2026-6:41
@@ -1147,8 +1328,8 @@ publication_day_and_place_hint,2026-08-01 gautam-buddha-nagar,2,008-386 008-403
 publication_day_and_place_hint,2026-08-01 gonda,2,008-386 008-403
 publication_day_and_place_hint,2026-08-02 gautam-buddha-nagar,2,006-178 008-322
 publication_day_and_place_hint,2026-08-04 gautam-buddha-nagar,2,009-024 017-125
-publication_day_and_place_hint,2026-08-06 gautam-buddha-nagar,2,010-298 010-326
-publication_day_and_place_hint,2026-08-06 prayagraj,2,010-326 2026-6:184
+publication_day_and_place_hint,2026-08-06 gautam-buddha-nagar,3,010-298 010-326 010-334
+publication_day_and_place_hint,2026-08-06 prayagraj,3,010-326 010-334 2026-6:184
 publication_day_and_place_hint,2026-08-07 amethi,3,010-340 010-343 017-213
 publication_day_and_place_hint,2026-08-07 deoria,2,007-450 017-057
 publication_day_and_place_hint,2026-08-07 gautam-buddha-nagar,7,006-376 007-450 010-109 010-122 010-303 017-044 017-057
@@ -1160,11 +1341,12 @@ publication_day_and_place_hint,2026-08-09 gautam-buddha-nagar,4,006-074 008-092 
 publication_day_and_place_hint,2026-08-09 shamli,2,011-083 017-252
 publication_day_and_place_hint,2026-08-10 gautam-buddha-nagar,3,008-339 017-080 2026-6:238
 publication_day_and_place_hint,2026-08-10 ghazipur,2,008-339 017-080
-publication_day_and_place_hint,2026-08-11 gautam-buddha-nagar,2,006-045 009-444
+publication_day_and_place_hint,2026-08-11 gautam-buddha-nagar,3,006-045 009-376 009-444
+publication_day_and_place_hint,2026-08-12 gautam-buddha-nagar,2,009-390 011-101
 publication_day_and_place_hint,2026-08-13 auraiya,2,006-217 017-152
 publication_day_and_place_hint,2026-08-13 chandauli,2,007-387 011-282
 publication_day_and_place_hint,2026-08-13 etawah,2,006-217 017-152
-publication_day_and_place_hint,2026-08-13 gautam-buddha-nagar,5,006-217 007-387 008-005 011-282 017-152
+publication_day_and_place_hint,2026-08-13 gautam-buddha-nagar,6,006-217 007-387 008-005 008-318 011-282 017-152
 publication_day_and_place_hint,2026-08-13 varanasi,2,007-387 011-282
 publication_day_and_place_hint,2026-08-14 azamgarh,3,006-284 006-290 016-398
 publication_day_and_place_hint,2026-08-14 basti,2,009-279 017-210
@@ -1186,6 +1368,7 @@ publication_day_and_place_hint,2026-08-20 fatehpur,2,008-052 008-078
 publication_day_and_place_hint,2026-08-20 gautam-buddha-nagar,6,008-052 008-078 008-258 009-159 009-160 017-225
 publication_day_and_place_hint,2026-08-22 bijnor,2,007-248 017-016
 publication_day_and_place_hint,2026-08-22 gautam-buddha-nagar,5,007-248 011-147 017-016 017-167 017-266
+publication_day_and_place_hint,2026-08-22 ghaziabad,2,009-204 017-167
 publication_day_and_place_hint,2026-08-23 gautam-buddha-nagar,3,006-235 006-389 009-285
 publication_day_and_place_hint,2026-08-24 gautam-buddha-nagar,4,009-350 009-377 017-130 017-135
 publication_day_and_place_hint,2026-08-24 shahjahanpur,4,009-350 009-377 017-130 017-135
@@ -1200,17 +1383,21 @@ publication_day_and_place_hint,2026-08-27 gonda,2,007-203 007-205
 publication_day_and_place_hint,2026-08-28 balrampur,2,008-019 009-270
 publication_day_and_place_hint,2026-08-28 deoria,2,007-417 022-134
 publication_day_and_place_hint,2026-08-28 etah,2,008-019 009-270
-publication_day_and_place_hint,2026-08-28 gautam-buddha-nagar,4,007-417 008-415 010-161 2026-6:14
+publication_day_and_place_hint,2026-08-28 gautam-buddha-nagar,5,007-417 008-415 010-083 010-161 2026-6:14
+publication_day_and_place_hint,2026-08-28 gorakhpur,2,008-415 010-083
 publication_day_and_place_hint,2026-08-28 lakhimpur-kheri,2,008-019 009-270
 publication_day_and_place_hint,2026-08-28 rampur,2,008-019 009-270
-publication_day_and_place_hint,2026-08-29 gautam-buddha-nagar,4,006-379 007-046 008-374 2026-6:282
+publication_day_and_place_hint,2026-08-29 gautam-buddha-nagar,5,006-379 007-046 008-374 011-265 2026-6:282
 publication_day_and_place_hint,2026-08-29 ghaziabad,2,008-247 008-261
 publication_day_and_place_hint,2026-08-29 ghazipur,2,008-352 008-374
 publication_day_and_place_hint,2026-08-29 meerut,2,008-247 008-261
-publication_day_and_place_hint,2026-08-30 gautam-buddha-nagar,4,009-223 009-248 010-442 017-116
+publication_day_and_place_hint,2026-08-30 gautam-buddha-nagar,6,009-223 009-248 010-442 011-203 017-116 017-275
 publication_day_and_place_hint,2026-08-30 kanpur-nagar,3,009-223 009-248 017-116
+publication_day_and_place_hint,2026-08-30 lucknow,2,011-203 017-275
+publication_day_and_place_hint,2026-08-30 rampur,2,011-203 017-275
+publication_day_and_place_hint,2026-08-30 sultanpur,2,011-203 017-275
 publication_day_and_place_hint,2026-08-31 baghpat,2,006-366 016-419
-publication_day_and_place_hint,2026-08-31 gautam-buddha-nagar,2,006-366 016-419
+publication_day_and_place_hint,2026-08-31 gautam-buddha-nagar,3,006-366 009-307 016-419
 publication_day_and_place_hint,2026-08-31 ghaziabad,2,006-366 016-419
 publication_day_and_place_hint,2026-08-31 hapur,2,006-366 016-419
 publication_day_and_place_hint,2026-09-01 gautam-buddha-nagar,2,010-149 010-421
@@ -1220,7 +1407,7 @@ publication_day_and_place_hint,2026-09-02 gautam-buddha-nagar,3,006-246 008-422 
 publication_day_and_place_hint,2026-09-02 hardoi,2,006-246 016-381
 publication_day_and_place_hint,2026-09-02 jalaun,2,006-246 016-381
 publication_day_and_place_hint,2026-09-03 bahraich,3,006-432 006-433 007-005
-publication_day_and_place_hint,2026-09-03 gautam-buddha-nagar,5,006-432 006-433 007-005 007-167 009-193
+publication_day_and_place_hint,2026-09-03 gautam-buddha-nagar,7,006-432 006-433 007-005 007-167 009-193 009-199 009-297
 publication_day_and_place_hint,2026-09-03 lakhimpur-kheri,3,006-432 006-433 007-005
 publication_day_and_place_hint,2026-09-04 gautam-buddha-nagar,6,006-406 009-356 010-125 010-324 016-425 017-041
 publication_day_and_place_hint,2026-09-04 lakhimpur-kheri,2,009-356 016-425
@@ -1231,9 +1418,11 @@ publication_day_and_place_hint,2026-09-06 auraiya,2,008-025 008-026
 publication_day_and_place_hint,2026-09-06 etawah,3,005-423 008-025 008-026
 publication_day_and_place_hint,2026-09-06 gautam-buddha-nagar,6,005-423 008-025 008-026 010-091 010-107 010-129
 publication_day_and_place_hint,2026-09-06 meerut,3,010-091 010-107 010-129
-publication_day_and_place_hint,2026-09-07 gautam-buddha-nagar,7,008-395 009-383 009-384 009-387 010-390 011-123 017-265
+publication_day_and_place_hint,2026-09-07 gautam-buddha-nagar,8,008-395 009-383 009-384 009-387 010-390 011-123 011-124 017-265
 publication_day_and_place_hint,2026-09-07 lakhimpur-kheri,3,009-383 009-384 009-387
-publication_day_and_place_hint,2026-09-07 shravasti,2,011-123 017-265
+publication_day_and_place_hint,2026-09-07 meerut,2,010-131 010-132
+publication_day_and_place_hint,2026-09-07 shamli,2,010-131 010-132
+publication_day_and_place_hint,2026-09-07 shravasti,3,011-123 011-124 017-265
 publication_day_and_place_hint,2026-09-08 fatehpur,2,008-055 008-058
 publication_day_and_place_hint,2026-09-08 gautam-buddha-nagar,3,008-055 008-058 008-151
 publication_day_and_place_hint,2026-09-10 bhadohi,2,010-155 010-156
@@ -1257,7 +1446,8 @@ publication_day_and_place_hint,2026-09-17 sambhal,2,011-011 017-236
 publication_day_and_place_hint,2026-09-18 gautam-buddha-nagar,2,006-173 009-389
 publication_day_and_place_hint,2026-09-19 budaun,2,011-019 017-240
 publication_day_and_place_hint,2026-09-19 gautam-buddha-nagar,3,011-001 011-019 017-240
-publication_day_and_place_hint,2026-09-20 gautam-buddha-nagar,2,006-388 011-052
+publication_day_and_place_hint,2026-09-20 gautam-buddha-nagar,3,006-388 011-052 011-056
+publication_day_and_place_hint,2026-09-20 hardoi,2,011-052 011-056
 publication_day_and_place_hint,2026-09-22 gautam-buddha-nagar,3,006-357 006-365 011-164
 publication_day_and_place_hint,2026-09-22 meerut,2,006-357 006-365
 publication_day_and_place_hint,2026-09-23 gautam-buddha-nagar,2,007-284 010-367
@@ -1266,7 +1456,7 @@ publication_day_and_place_hint,2026-09-24 gautam-buddha-nagar,3,006-434 008-084 
 publication_day_and_place_hint,2026-09-24 gonda,2,006-434 008-084
 publication_day_and_place_hint,2026-09-25 bahraich,2,007-001 007-004
 publication_day_and_place_hint,2026-09-25 fatehpur,2,008-061 2026-6:164
-publication_day_and_place_hint,2026-09-25 gautam-buddha-nagar,4,007-001 007-004 008-061 009-167
+publication_day_and_place_hint,2026-09-25 gautam-buddha-nagar,5,007-001 007-004 008-061 009-167 010-022
 publication_day_and_place_hint,2026-09-25 gonda,2,007-001 007-004
 publication_day_and_place_hint,2026-09-27 gautam-buddha-nagar,3,011-136 011-244 011-245
 publication_day_and_place_hint,2026-09-27 unnao,2,011-244 011-245
@@ -1333,7 +1523,11 @@ publication_day_and_place_hint,2026-11-07 gautam-buddha-nagar,2,007-029 008-162
 publication_day_and_place_hint,2026-11-10 gautam-buddha-nagar,2,006-072 006-153
 publication_day_and_place_hint,2026-11-11 gautam-buddha-nagar,2,008-213 008-232
 publication_day_and_place_hint,2026-11-13 bahraich,2,006-429 009-443
-publication_day_and_place_hint,2026-11-13 gautam-buddha-nagar,6,006-359 006-429 007-279 009-443 010-044 2026-6:130
+publication_day_and_place_hint,2026-11-13 bareilly,2,007-279 017-027
+publication_day_and_place_hint,2026-11-13 gautam-buddha-nagar,7,006-359 006-429 007-279 009-443 010-044 017-027 2026-6:130
+publication_day_and_place_hint,2026-11-14 gautam-buddha-nagar,2,006-095 011-112
+publication_day_and_place_hint,2026-11-14 muzaffarnagar,2,006-095 011-112
+publication_day_and_place_hint,2026-11-14 shamli,2,006-095 011-112
 publication_day_and_place_hint,2026-11-15 bijnor,2,007-231 017-014
 publication_day_and_place_hint,2026-11-15 gautam-buddha-nagar,3,007-231 008-017 017-014
 publication_day_and_place_hint,2026-11-15 ghaziabad,2,007-231 017-014
@@ -1348,7 +1542,7 @@ publication_day_and_place_hint,2026-11-17 ghaziabad,3,008-254 008-259 011-073
 publication_day_and_place_hint,2026-11-17 mirzapur,2,011-273 017-284
 publication_day_and_place_hint,2026-11-17 shamli,3,008-254 008-259 011-073
 publication_day_and_place_hint,2026-11-17 varanasi,2,011-273 017-284
-publication_day_and_place_hint,2026-11-19 gautam-buddha-nagar,3,006-232 011-045 017-248
+publication_day_and_place_hint,2026-11-19 gautam-buddha-nagar,4,006-232 010-071 011-045 017-248
 publication_day_and_place_hint,2026-11-19 lakhimpur-kheri,2,011-045 017-248
 publication_day_and_place_hint,2026-11-19 shahjahanpur,2,011-045 017-248
 publication_day_and_place_hint,2026-11-20 gautam-buddha-nagar,2,009-082 016-410
@@ -1361,6 +1555,7 @@ publication_day_and_place_hint,2026-11-26 gautam-buddha-nagar,2,009-354 016-374
 publication_day_and_place_hint,2026-11-27 gautam-buddha-nagar,2,009-368 011-080
 publication_day_and_place_hint,2026-11-28 gautam-buddha-nagar,2,008-351 008-368
 publication_day_and_place_hint,2026-11-28 ghazipur,2,008-351 008-368
+publication_day_and_place_hint,2026-11-29 gautam-buddha-nagar,2,007-130 010-353
 publication_day_and_place_hint,2026-11-30 gautam-buddha-nagar,3,009-191 011-072 017-253
 publication_day_and_place_hint,2026-11-30 shamli,2,011-072 017-253
 publication_day_and_place_hint,2026-12-02 ayodhya,3,006-259 007-283 007-402
